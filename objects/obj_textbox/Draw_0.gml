@@ -65,9 +65,10 @@ if state.active && (instance_number(obj_transition) < 1 && instance_number(obj_b
 		// TODO: Don't draw text while a transition between scenes is occuring...
 		draw_char += text_speed;
 		draw_char = clamp(draw_char, 0, text_length[page]); 
-		// if (draw_char % 2) == 0 {
-		//	audio_play_sound(sfx_blip, 1, false, global.volume.master*global.volume.sfx);
-		//}
+		if (draw_char % 2) == 0 {
+			audio_stop_sound(sfx_blip);
+			audio_play_sound(sfx_blip, 1, false, 0.5);
+		}
 	}
 	
 	// What does this get used for?
@@ -91,9 +92,13 @@ if state.active && (instance_number(obj_transition) < 1 && instance_number(obj_b
 		var	_portrait_y_target = 0;
 	
 		// Draw the character that is speaking
-	
 		if portrait[page] != noone {
-			draw_sprite_ext(portrait[page], image[page], 0, 144-40-64, 1.0, 1.0, 0, c_white, 1);	
+			// Constance will be drawn on the left, others will be drawn on the right
+			if (portrait[page] == pt_constance) {
+				draw_sprite_ext(portrait[page], image[page], 0, 144-40-64, 1.0, 1.0, 0, c_white, 1);
+			} else {
+				draw_sprite_ext(portrait[page], image[page], 160-64, 144-40-64, 1.0, 1.0, 0, c_white, 1);	
+			}
 		}
 	
 		// Options

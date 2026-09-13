@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"snd_blip",
+  "%Name":"sfx_blip",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.0,
+  "duration":0.15594104,
   "exportDir":"",
-  "name":"snd_blip",
+  "name":"sfx_blip",
   "parent":{
     "name":"Sounds",
     "path":"folders/Sounds.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"",
+  "soundFile":"sfx_blip.wav",
   "volume":1.0,
 }
