@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"nt_asset_storage",
+  "name":"nt_asset_storage",
+  "parent":{
+    "name":"the-birth-of-magic",
+    "path":"the-birth-of-magic.yyp",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

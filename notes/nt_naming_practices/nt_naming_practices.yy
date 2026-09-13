@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"nt_naming_practices",
+  "name":"nt_naming_practices",
+  "parent":{
+    "name":"Sprites",
+    "path":"folders/Sprites.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

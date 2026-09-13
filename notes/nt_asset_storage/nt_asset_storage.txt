@@ -1,0 +1,6 @@
+We have a folder called "Artist Images" that is always intended to contain our completed art projects.
+Even for this project, whenever we create assets intended for use here, we will store them in
+.../Artist Images/gbjam14-prep
+
+GameMaker is never intended to serve as the source of truth for any designed assets. That is, assets should
+always be edited and exported outside GameMaker and then brought into GameMaker later.
