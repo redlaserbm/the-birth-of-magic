@@ -1,13 +1,13 @@
 {
   "$GMTileSet":"v1",
-  "%Name":"ts_test",
+  "%Name":"ts_wishing_grounds",
   "autoTileSets":[],
   "macroPageTiles":{
     "SerialiseHeight":0,
     "SerialiseWidth":0,
     "TileSerialiseData":[],
   },
-  "name":"ts_test",
+  "name":"ts_wishing_grounds",
   "out_columns":16,
   "out_tilehborder":1,
   "out_tilevborder":1,
@@ -18,8 +18,8 @@
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"tss_test",
-    "path":"sprites/tss_test/tss_test.yy",
+    "name":"tss_wishing_grounds",
+    "path":"sprites/tss_wishing_grounds/tss_wishing_grounds.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{

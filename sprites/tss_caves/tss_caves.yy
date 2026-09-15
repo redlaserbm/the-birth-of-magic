@@ -1,27 +1,27 @@
 {
   "$GMSprite":"v2",
-  "%Name":"tss_test",
+  "%Name":"tss_caves",
   "bboxMode":0,
-  "bbox_bottom":191,
+  "bbox_bottom":111,
   "bbox_left":0,
-  "bbox_right":223,
-  "bbox_top":0,
+  "bbox_right":95,
+  "bbox_top":16,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"93866239-c87e-4748-bb24-2a4992cf3843","name":"93866239-c87e-4748-bb24-2a4992cf3843","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7c04e061-65d3-42d3-ab1f-009a97d02d55","name":"7c04e061-65d3-42d3-ab1f-009a97d02d55","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":256,
+  "height":144,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"c3058540-5619-4db1-84c8-a6f3239f2b3e","blendMode":0,"displayName":"default","isLocked":false,"name":"c3058540-5619-4db1-84c8-a6f3239f2b3e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"37139c8d-239d-4419-8aff-39d32e7f4e84","blendMode":0,"displayName":"default","isLocked":false,"name":"37139c8d-239d-4419-8aff-39d32e7f4e84","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"tss_test",
+  "name":"tss_caves",
   "nineSlice":null,
   "origin":0,
   "parent":{
@@ -33,7 +33,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"tss_test",
+    "%Name":"tss_caves",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -57,7 +57,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"tss_test",
+    "name":"tss_caves",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"93866239-c87e-4748-bb24-2a4992cf3843","path":"sprites/tss_test/tss_test.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"b042a776-2913-4e9c-961b-dea90a63e404","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7c04e061-65d3-42d3-ab1f-009a97d02d55","path":"sprites/tss_caves/tss_caves.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"69598014-916f-462b-a8e5-d32c7163b4f8","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":256,
+  "width":160,
 }
