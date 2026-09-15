@@ -1,0 +1,19 @@
+Spells can be cast using your quantity of rockerinos
+
+Cost 0: Drop Pebble in front of you
+Cost 1: Levitate and Glow a pebble - attract attention, move 2 tiles, turn 
+
+Cost 3: Magical Shove - Enemies automatically attack
+
+Cost 5: Enemy Swap - Line of stipulation
+
+Cost 10: Meteor Smash
+
+
+B Cycles Spells
+A Casts
+
+Small spell HUD
+
+Enemies are tiles with 1 tile turn range on sides, blind spot behind
+2 tile chase range in front, and 1 tile instant kill directly in front.
