@@ -37,6 +37,8 @@ if (room == rm_parent_level) {
 		scr_textbox_create("intro");
 		obj_music.change_music(mus_constance);
 	}
+} else if (room == rm_title) {
+	obj_music.change_music(mus_constance);
 }
 	
 //	if !(state.flags.shop_convo) { scr_textbox_create("shop") };	
