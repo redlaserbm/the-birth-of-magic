@@ -51,10 +51,7 @@ if !(_active_instances) {
 	var _fudge_y = sin(direction*pi/180);
 
 	if (_b_button) {
-		var _interactable = collision_point(x + GRID_SIZE*_fudge_x,y - GRID_SIZE*_fudge_y,obj_npc_test, false, true);
-		if (_interactable) {
-			scr_activate(_interactable);
-		}
+        current_spell.effect()
 	}
 	
 }
