@@ -1,6 +1,7 @@
 Sprites intended to be used for characters or objects should be prefixed with spr (ie spr_laser)
 Sprites intended to be used for backgrounds should be prefixed with bg (ie bg_wishing_grounds)
 Sprites intended to be used for tilesets should be prefixed with tss (ie tss_wishing_grounds)
+Sprites intended to be used as portraits (for dialogue/cutscenes) should be prefixed with pt (ie, pt_laser)
 
 Tilesets derived from tileset sprites should be prefixed with ts and clearly named in such a way that
 the sprite they use for the tileset is easily identifiable. (ie ts_wishing_grounds uses tss_wishing_grounds)

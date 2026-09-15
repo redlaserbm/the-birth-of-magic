@@ -1,16 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"obj_laser",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "%Name":"obj_transition_block",
+  "eventList":[],
   "managed":true,
-  "name":"obj_laser",
+  "name":"obj_transition_block",
   "overriddenProperties":[],
   "parent":{
-    "name":"Characters",
-    "path":"folders/Objects/Characters.yy",
+    "name":"Helpers",
+    "path":"folders/Objects/Helpers.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -31,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_laser_idle",
-    "path":"sprites/spr_laser_idle/spr_laser_idle.yy",
+    "name":"spr_transition_block",
+    "path":"sprites/spr_transition_block/spr_transition_block.yy",
   },
   "spriteMaskId":null,
   "visible":true,

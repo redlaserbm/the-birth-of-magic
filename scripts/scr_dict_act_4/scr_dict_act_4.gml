@@ -3,8 +3,6 @@
 
 function scr_dict_act_4(_text_id){
 	
-	show_debug_message("GOT TO HERE");
-	
 	switch(_text_id){
 		
 		case("convo"):

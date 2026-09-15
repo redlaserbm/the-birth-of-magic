@@ -21,6 +21,7 @@ state = {
 };
 
 state.flags = {
+	intro_convo_start: false,
 	act4_convo_start: false, // Set to true when the dialogue between Constance and Lagrange *after* Lagrange returns from recovering rarium is triggered.
 };
 

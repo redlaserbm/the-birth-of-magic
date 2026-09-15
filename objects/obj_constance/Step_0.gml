@@ -17,32 +17,32 @@ if !(_active_instances) {
 
 	var _b_button = keyboard_check_pressed(ord("X"));
 
-	// Only process movement inputs on frames in which Laser is on a square
+	// Only process movement inputs on frames in which Constance is on a square
 	if ((x+GRID_SIZE/2) % GRID_SIZE == 0) & ((y+GRID_SIZE/2) % GRID_SIZE == 0) {
 		speed = 0;
 		if _key_right {
 			if ( not collision_point(x+GRID_SIZE, y, obj_wall, false, true) ) { speed = move_speed; }
-			sprite_index = spr_laser_right;
+			sprite_index = spr_constance_right;
 			direction = 0;
 		} else if _key_up {
 			if ( not collision_point(x, y - GRID_SIZE, obj_wall, false, true) ) { speed = move_speed; }
 			direction = 90;
-			sprite_index = spr_laser_up;
+			sprite_index = spr_constance_up;
 		} else if _key_left {
 			if ( not collision_point(x - GRID_SIZE, y, obj_wall, false, true) ) { speed = move_speed; }
 			direction = 180;
-			sprite_index = spr_laser_left;
+			sprite_index = spr_constance_left;
 		} else if _key_down {
 			if ( not collision_point(x, y + GRID_SIZE, obj_wall, false, true) ) { speed = move_speed; }
 			direction = 270;
-			sprite_index = spr_laser_down;
+			sprite_index = spr_constance_down;
 		} else {
 			speed = 0;
 		}
 	}
 
 	if (speed == 0) {
-		sprite_index = spr_laser_idle;
+		sprite_index = spr_constance_idle;
 		image_index = direction/90;
 	}
 
