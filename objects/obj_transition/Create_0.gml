@@ -11,3 +11,13 @@ timer = 0;
 if !variable_instance_exists(self, "target_room") {
 	target_room = rm_main_menu;	
 }
+
+// Dictates the placement of transition tiles for our cool transition
+grid_x = -1;
+grid_y = 0;
+
+radians = 0;
+
+// indexes_to_draw = [];
+
+show_debug_message("CREATED OBJ_TRANSITION");

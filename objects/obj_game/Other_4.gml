@@ -10,35 +10,34 @@
 
 // Ensure game is reading dialogue from the correct dictionary
 switch (room) {
-	case rm_test:
+	case rm_parent_level:
 		global.dictionary = scr_dict_test;
 		break;
 		
-	case rm_act_4:
+	case rm_parent_cutscene:
 		global.dictionary = scr_dict_act_4;
+		break;
+		
+	case rm_cutscene_intro:
+		global.dictionary = scr_dict_intro;
 		break;
 }
 
-// This object spawns multiple other important objects essential to the game.
-// The reason for having separate objects over containing everything in obj_game is code cleanliness purposes
-
-// LASER NOTE:
-// For now, we don't have a reason to trigger dialogue upon room entry, although we should devise
-// a test for this soon. 
-if (room == rm_test) {
+if (room == rm_parent_level) {
 	obj_music.change_music(mus_wishing_grounds);	
-}
-
-// This room should trigger dialogue immediately upon entering
-if (room == rm_act_4) {
+} else if (room == rm_parent_cutscene) {
 	
 	if !(state.flags.act4_convo_start) { 
 		scr_textbox_create("convo"); 
 		obj_music.change_music(mus_constance);	
 	};
 	
+} else if (room == rm_cutscene_intro) {
+	if !(state.flags.intro_convo_start) {
+		scr_textbox_create("intro");
+		obj_music.change_music(mus_constance);
+	}
 }
-//} else if (room == rm_test_shop) {
 	
 //	if !(state.flags.shop_convo) { scr_textbox_create("shop") };	
 

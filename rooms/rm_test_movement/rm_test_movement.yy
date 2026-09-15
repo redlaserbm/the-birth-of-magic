@@ -133,9 +133,9 @@
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":false,"instances":[
-        {"$GMRInstance":"v4","%Name":"inst_70A67A55","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":true,"inheritedItemId":{"name":"inst_70A67A55","path":"rooms/rm_test/rm_test.yy",},"inheritItemSettings":false,"isDnd":false,"name":"inst_70A67A55","objectId":{"name":"obj_laser","path":"objects/obj_laser/obj_laser.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":40.0,"y":24.0,},
-        {"$GMRInstance":"v4","%Name":"inst_6EE968D4","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":true,"inheritedItemId":{"name":"inst_6EE968D4","path":"rooms/rm_test/rm_test.yy",},"inheritItemSettings":false,"isDnd":false,"name":"inst_6EE968D4","objectId":{"name":"obj_npc_test","path":"objects/obj_npc_test/obj_npc_test.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":208.0,"y":32.0,},
-        {"$GMRInstance":"v4","%Name":"inst_487E915D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":true,"inheritedItemId":{"name":"inst_487E915D","path":"rooms/rm_test/rm_test.yy",},"inheritItemSettings":false,"isDnd":false,"name":"inst_487E915D","objectId":{"name":"obj_init","path":"objects/obj_init/obj_init.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_70A67A55","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":true,"inheritedItemId":{"name":"inst_70A67A55","path":"rooms/rm_parent_level/rm_parent_level.yy",},"inheritItemSettings":false,"isDnd":false,"name":"inst_70A67A55","objectId":{"name":"obj_constance","path":"objects/obj_constance/obj_constance.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":40.0,"y":24.0,},
+        {"$GMRInstance":"v4","%Name":"inst_6EE968D4","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":true,"inheritedItemId":{"name":"inst_6EE968D4","path":"rooms/rm_parent_level/rm_parent_level.yy",},"inheritItemSettings":false,"isDnd":false,"name":"inst_6EE968D4","objectId":{"name":"obj_npc_test","path":"objects/obj_npc_test/obj_npc_test.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":208.0,"y":32.0,},
+        {"$GMRInstance":"v4","%Name":"inst_487E915D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":true,"inheritedItemId":{"name":"inst_487E915D","path":"rooms/rm_parent_level/rm_parent_level.yy",},"inheritItemSettings":false,"isDnd":false,"name":"inst_487E915D","objectId":{"name":"obj_init","path":"objects/obj_init/obj_init.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
         {"$GMRInstance":"v4","%Name":"inst_56DDBA9D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_56DDBA9D","objectId":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":48.0,"y":0.0,},
         {"$GMRInstance":"v4","%Name":"inst_47DDCF75","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_47DDCF75","objectId":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":48.0,"y":16.0,},
         {"$GMRInstance":"v4","%Name":"inst_23774871","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_23774871","objectId":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":48.0,"y":32.0,},
@@ -297,7 +297,7 @@
           68,-5,132,3,133,65,114,-8,116,2,68,65,-5,68,-4,65,1,114,-8,116,2,68,65,-4,68,-2,65,-13,68,1,65,-4,68,
           1,65,-14,68,1,65,-4,68,-16,65,-22,68,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_test","path":"tilesets/ts_test/ts_test.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":true,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":false,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"spr_narrator","path":"sprites/spr_narrator/spr_narrator.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
+    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":true,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":false,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"pt_narrator","path":"sprites/pt_narrator/pt_narrator.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"rm_test_movement",
   "parent":{
@@ -305,8 +305,8 @@
     "path":"folders/Rooms.yy",
   },
   "parentRoom":{
-    "name":"rm_test",
-    "path":"rooms/rm_test/rm_test.yy",
+    "name":"rm_parent_level",
+    "path":"rooms/rm_parent_level/rm_parent_level.yy",
   },
   "physicsSettings":{
     "inheritPhysicsSettings":true,
@@ -325,7 +325,7 @@
   },
   "sequenceId":null,
   "views":[
-    {"hborder":80,"hport":720,"hspeed":-1,"hview":144,"inherit":false,"objectId":{"name":"obj_laser","path":"objects/obj_laser/obj_laser.yy",},"vborder":72,"visible":true,"vspeed":-1,"wport":800,"wview":160,"xport":0,"xview":0,"yport":0,"yview":0,},
+    {"hborder":80,"hport":720,"hspeed":-1,"hview":144,"inherit":false,"objectId":{"name":"obj_constance","path":"objects/obj_constance/obj_constance.yy",},"vborder":72,"visible":true,"vspeed":-1,"wport":800,"wview":160,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},

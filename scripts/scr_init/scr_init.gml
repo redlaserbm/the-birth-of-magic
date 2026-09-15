@@ -22,7 +22,7 @@ buttons = {
 // Puts the correct name to the correct speaker in dialogue
 speaker = ds_map_create();
 ds_map_add(speaker, spr_laser_idle, "Laser");
-ds_map_add(speaker, spr_narrator, "Narrator");
+ds_map_add(speaker, pt_narrator, "Narrator");
 
 // ### AUDIO ###
 volume = {

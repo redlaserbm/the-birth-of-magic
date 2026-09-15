@@ -1,0 +1,5 @@
+Use the parent rooms whenever possible to streamline the process of creating new rooms.
+rm_parent_cutscene should be used for creating cutscenes
+rm_parent_level should be used for creating gameplay levels
+
+rm_title is the game's title screen, and is intended to be traversed *first* when opening the game always.
