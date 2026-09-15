@@ -15,7 +15,7 @@ Known as a great scholar within this world, Lagrange, is an anthropomorphic rave
 Imani (20, she/her)
 Birthed from royalty, and fueled by rebellion, Imani is too important to take commands from anyone else. Enamored by the promise of great power that rarium brings, Imani has assembled an army of lackeys captured by her aura and a huge pirate ship to sail the seas in pursuit of this evergreen treasure.
 
-## Synposis
+## Synopsis
 After corroborating the findings of numerous geographers and studying past treatises on the kinds of terrain rarium is expected to be found in, Lagrange has pinpointed a possible field location where rarium could be found out --- a difficult-to-traverse cave that exists somewhere beyond the outskirts of society.
 
 Lagrange assigns Constance to go to the cave and retrieve the material on her behalf. Constance is reluctant to take on the job, having an uneasy feeling about having to travel so far out of the city. Lagrange dismisses the concerns as the job could be the most important for her research yet, and Constance reluctantly agrees to take on the job.
