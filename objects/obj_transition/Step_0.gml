@@ -65,11 +65,18 @@ if (timer % 1 == 0) && ((instance_number(obj_constance) < 1) || (obj_constance.s
 	} else {
 		// If we didn't find a valid position, we must have run out of places to look!
 		// show_debug_message("DESTROYING OBJ_TRANSITION");
+		if variable_instance_exists(self, "end_method") {
+			end_method();
+			instance_destroy(obj_transition_block);
+			instance_destroy();
+		}
+		
 		if (target_room) {
 			room_goto(target_room);
 		} else if variable_instance_exists(self, "target_text_id") && (target_text_id != noone) {
 			scr_textbox_create(target_text_id);	
 		}
+		
 		instance_destroy(obj_transition_block);
 		instance_destroy();
 	}
