@@ -7,7 +7,7 @@ enum SPELL {
 }
 
 spell_dictionary = [
-    createSpell("Drop Pebble"),
+    createSpell("Drop Pebble", 0, dropPebble),
     createSpell("Levitate Pebble"),
     createSpell("Magic Shove"),
     createSpell("Boogie Woogie"),
@@ -30,4 +30,13 @@ function createSpell(name, cost = 0, effect = undefined) {
 	}
 	
 	return spell
+}
+
+function dropPebble() {
+    with obj_constance {
+        var pebblePosX = x + lengthdir_x(GRID_SIZE, direction)
+        var pebblyPosY = y + lengthdir_y(GRID_SIZE, direction)        
+        show_debug_message(["pebble dropped at ", pebblePosX, ", ", pebblyPosY])
+        var pebble = instance_create_depth(pebblePosX, pebblyPosY, -100, obj_pebble)
+    }
 }
