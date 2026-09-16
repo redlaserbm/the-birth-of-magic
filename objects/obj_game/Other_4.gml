@@ -21,6 +21,10 @@ switch (room) {
 	case rm_cutscene_intro:
 		global.dictionary = scr_dict_intro;
 		break;
+	
+	default:
+		global.dictionary = scr_dict_ingame;
+		break;
 }
 
 if (room == rm_parent_level) {

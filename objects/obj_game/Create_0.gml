@@ -16,13 +16,21 @@ game_loaded = false;
 state = {
 	flags : {},
 	
-	background_sprite: false // Tracks what sprite the current room is using for the background
+	background_sprite: false, // Tracks what sprite the current room is using for the background
 	// We need this in order for visuals to appear accurate after saving/loading
+	
+	// For tracking how much rarium we have in our inventory
+	// Because of code limitations, we're going to track "player" variables here
+	rarium_count: 0,
+	
+	
 };
 
 state.flags = {
 	intro_convo_start: false,
 	act4_convo_start: false, // Set to true when the dialogue between Constance and Lagrange *after* Lagrange returns from recovering rarium is triggered.
+	
+	obtained_first_rarium: false // Set to true when the player obtains rarium for the first time.
 };
 
 save_key = false;

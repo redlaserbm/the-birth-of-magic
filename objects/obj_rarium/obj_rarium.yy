@@ -1,15 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"obj_main_menu",
+  "%Name":"obj_rarium",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_main_menu",
+  "name":"obj_rarium",
   "overriddenProperties":[],
   "parent":{
-    "name":"Helpers",
-    "path":"folders/Objects/Helpers.yy",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -29,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_rarium",
+    "path":"sprites/spr_rarium/spr_rarium.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
