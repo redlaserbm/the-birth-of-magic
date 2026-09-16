@@ -115,6 +115,7 @@
     {"id":{"name":"spr_laser_right","path":"sprites/spr_laser_right/spr_laser_right.yy",},},
     {"id":{"name":"spr_laser_up","path":"sprites/spr_laser_up/spr_laser_up.yy",},},
     {"id":{"name":"spr_npc_test","path":"sprites/spr_npc_test/spr_npc_test.yy",},},
+    {"id":{"name":"spr_pebble","path":"sprites/spr_pebble/spr_pebble.yy",},},
     {"id":{"name":"spr_textbox","path":"sprites/spr_textbox/spr_textbox.yy",},},
     {"id":{"name":"spr_transition_block","path":"sprites/spr_transition_block/spr_transition_block.yy",},},
     {"id":{"name":"spr_wall","path":"sprites/spr_wall/spr_wall.yy",},},
