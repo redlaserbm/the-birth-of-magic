@@ -43,6 +43,18 @@ function scr_draw_sprite(_spr, _img, _x, _y){
 	return _method
 };
 
+function scr_draw_bg(_bg, _img) {
+	scr_bg = _bg;
+	scr_img = _img;
+	var _method = function() {
+		draw_sprite(scr_bg, scr_img, 
+		camera_get_view_x(view_camera[0]), 
+		camera_get_view_y(view_camera[0])
+		);
+	}
+	return _method;
+}
+
 /// @function		scr_force_go()
 /// @description	Forces scr_text text to *not* wait for player input before advancing
 function scr_force_go() {

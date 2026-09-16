@@ -119,6 +119,14 @@ function scr_room_goto(_name, _instant = false){
 	}
 }
 
+// 
+function scr_transition() {
+	var _method = function() {
+		instance_create_depth(0,0,depth-1,obj_transition);	
+	}
+	array_push(end_action, _method);
+}
+
 function scr_flag(_name, _instant = false, _value = true){
 	
 	hash = variable_get_hash(_name);

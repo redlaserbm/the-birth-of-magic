@@ -1,0 +1,6 @@
+obj_transition is primarily intended for transitioning from room to room.
+Initializing this object with the "target_room" variable set to the desired room will
+foster this functionality.
+
+However, I've also introduced functionality to allow it to transition into "in-place"
+cutscenes.

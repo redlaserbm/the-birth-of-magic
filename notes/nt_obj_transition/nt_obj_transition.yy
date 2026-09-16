@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"nt_obj_transition",
+  "name":"nt_obj_transition",
+  "parent":{
+    "name":"Helpers",
+    "path":"folders/Objects/Helpers.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

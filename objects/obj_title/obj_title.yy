@@ -10,8 +10,8 @@
   "name":"obj_title",
   "overriddenProperties":[],
   "parent":{
-    "name":"Game Management",
-    "path":"folders/Objects/Game Management.yy",
+    "name":"Helpers",
+    "path":"folders/Objects/Helpers.yy",
   },
   "parentObjectId":null,
   "persistent":false,
