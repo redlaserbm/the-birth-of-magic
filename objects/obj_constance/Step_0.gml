@@ -50,7 +50,7 @@ if !(_active_instances) {
 	var _fudge_x = cos(direction*pi/180);
 	var _fudge_y = sin(direction*pi/180);
 
-	if (_b_button) {
+	if (_b_button && speed = 0) {
         current_spell.effect()
 	}
 	
