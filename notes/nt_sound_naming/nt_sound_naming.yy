@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"nt_sound_naming",
+  "name":"nt_sound_naming",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}
