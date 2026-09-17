@@ -5,4 +5,11 @@ timer = 0;
 timer_left = 0;
 timer_right = 0;
 
+move_speed = 1;
+
 debug = false;
+
+target_x = x;
+target_y = y;
+
+subimg = 0;

@@ -29,19 +29,19 @@ if !(_active_instances) {
 if ((x+GRID_SIZE/2) % GRID_SIZE == 0) & ((y+GRID_SIZE/2) % GRID_SIZE == 0) {
 	speed = 0;
 	if _key_right {
-		if ( not collision_point(x+GRID_SIZE, y, obj_wall, false, true) ) { speed = move_speed; }
+		if ( not collision_point(x+GRID_SIZE, y, [obj_wall, obj_guard], false, true) ) { speed = move_speed; }
 		sprite_index = spr_constance_right;
 		direction = 0;
 	} else if _key_up {
-		if ( not collision_point(x, y - GRID_SIZE, obj_wall, false, true) ) { speed = move_speed; }
+		if ( not collision_point(x, y - GRID_SIZE, [obj_wall, obj_guard], false, true) ) { speed = move_speed; }
 		direction = 90;
 		sprite_index = spr_constance_up;
 	} else if _key_left {
-		if ( not collision_point(x - GRID_SIZE, y, obj_wall, false, true) ) { speed = move_speed; }
+		if ( not collision_point(x - GRID_SIZE, y,  [obj_wall, obj_guard], false, true) ) { speed = move_speed; }
 		direction = 180;
 		sprite_index = spr_constance_left;
 	} else if _key_down {
-		if ( not collision_point(x, y + GRID_SIZE, obj_wall, false, true) ) { speed = move_speed; }
+		if ( not collision_point(x, y + GRID_SIZE, [obj_wall, obj_guard], false, true) ) { speed = move_speed; }
 		direction = 270;
 		sprite_index = spr_constance_down;
 	} else {
@@ -68,4 +68,14 @@ var _rarium = instance_place(x,y, obj_rarium);
 if (_rarium != noone) {
 	instance_destroy(_rarium);	
 	obj_game.state.rarium_count += 1;
+}
+
+// CONSTANCE DIES IF THEY ARE HIT BY A SWORD
+if place_meeting(x,y,obj_sword) {
+    instance_destroy(self);
+    audio_play_sound(sfx_hit_by_sword, 1, false);
+    if (instance_number(obj_music) > 0) {
+        obj_music.bullshit_multiplier = 0;
+    }
+    obj_game.alarm[1] = 60;
 }
