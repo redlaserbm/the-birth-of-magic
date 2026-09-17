@@ -23,3 +23,14 @@ Lagrange assigns Constance to go to the cave and retrieve the material on her be
 When Constance arrives at the cave, they quickly find and obtain the rarium, but soon after, Imani arrives on the scene with her lackeys. Constance hides, and takes the rarium with them, but while holding it in their hands, they accidentally "absorb" the rarium, creating a blinding light that exposes their location, but also (inadvertently) granting new powers.
 
 Constance fights their way out of the cave, defeating Imani and her lackeys, returning to Lagrange in a rather stressful state.
+
+## Credits*
+Game Design - SpoonOil
+Level Design - SpoonOil
+Programming - redlaserbm, SpoonOil
+Scenario Writing - redlaserbm
+Character Design - redlaserbm, icyywifie
+Dialogue Writing - redlaserbm
+Art - redlaserbm
+Music - redlaserbm
+
