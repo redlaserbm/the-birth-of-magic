@@ -107,6 +107,7 @@
     {"id":{"name":"mus_forest","path":"sounds/mus_forest/mus_forest.yy",},},
     {"id":{"name":"mus_wishing_grounds","path":"sounds/mus_wishing_grounds/mus_wishing_grounds.yy",},},
     {"id":{"name":"sfx_blip","path":"sounds/sfx_blip/sfx_blip.yy",},},
+    {"id":{"name":"sfx_transition","path":"sounds/sfx_transition/sfx_transition.yy",},},
     {"id":{"name":"bg_imani","path":"sprites/bg_imani/bg_imani.yy",},},
     {"id":{"name":"bg_library","path":"sprites/bg_library/bg_library.yy",},},
     {"id":{"name":"bg_rarium","path":"sprites/bg_rarium/bg_rarium.yy",},},

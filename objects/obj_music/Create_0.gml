@@ -18,6 +18,9 @@ if (state.bg_music_new != asset_get_index(audio_get_name(state.bg_music))) {
 	state.bg_music = state.bg_music = audio_play_sound(state.bg_music_new,0,true, global.volume.master*global.volume.music);
 };
 
+// The idea is that when certain sound effects are playing, this should be set to 0.
+bullshit_multiplier = 1;
+
 music_fade_time = 1;
 
 change_music = function(_music, _fade_time = music_fade_time) {
