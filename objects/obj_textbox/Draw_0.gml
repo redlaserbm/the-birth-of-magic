@@ -14,7 +14,7 @@ if !setup {
 	setup = true;
 	
 	draw_set_font(global.main_font);
-	draw_set_color(c_white);
+	draw_set_color(make_colour_rgb(255, 233, 253));
 	
 	// When we set a point to draw text from, we will be setting the TOP-LEFT most point of that text
 	draw_set_valign(fa_top);
@@ -57,6 +57,7 @@ if state.active && (instance_number(obj_transition) < 1 && instance_number(obj_b
 	
 	// Display accompanying image with text (other than portrait) or more!
 	for (var _i = 0; _i < array_length(methods[page]); _i++) {
+		show_debug_message("Performing method " + string(_i) + " for page " + string(page));
 		methods[page][_i]();	
 	}
 	
@@ -67,7 +68,7 @@ if state.active && (instance_number(obj_transition) < 1 && instance_number(obj_b
 		draw_char = clamp(draw_char, 0, text_length[page]); 
 		if (draw_char % 2) == 0 {
 			audio_stop_sound(sfx_blip);
-			audio_play_sound(sfx_blip, 1, false, 0.5);
+			audio_play_sound(sfx_blip, 1, false, 0.4);
 		}
 	}
 	
@@ -95,9 +96,9 @@ if state.active && (instance_number(obj_transition) < 1 && instance_number(obj_b
 		if portrait[page] != noone {
 			// Constance will be drawn on the left, others will be drawn on the right
 			if (portrait[page] == pt_constance) {
-				draw_sprite_ext(portrait[page], image[page], 0, 144-40-64, 1.0, 1.0, 0, c_white, 1);
+				draw_sprite_ext(portrait[page], image[page], _textbox_x + 0, _textbox_y + 144-40-64, 1.0, 1.0, 0, c_white, 1);
 			} else {
-				draw_sprite_ext(portrait[page], image[page], 160-64, 144-40-64, 1.0, 1.0, 0, c_white, 1);	
+				draw_sprite_ext(portrait[page], image[page], _textbox_x + 160-64, _textbox_y + 144-40-64, 1.0, 1.0, 0, c_white, 1);	
 			}
 		}
 	

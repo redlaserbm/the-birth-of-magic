@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_dict_ingame",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_dict_ingame",
+  "parent":{
+    "name":"Dictionaries",
+    "path":"folders/Scripts/Dictionaries.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

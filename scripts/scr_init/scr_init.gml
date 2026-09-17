@@ -14,7 +14,7 @@ buttons = {
 	dpad_down: vk_down,
 	
 	select: vk_space,
-	enter: vk_enter
+	start: vk_enter
 };
 
 // ### SPEAKERS ###

@@ -1,5 +1,12 @@
-
 var _active_instances = false;
+
+var _key_right = false;
+var _key_up  = false;
+var _key_left = false;
+var _key_down = false;
+var _b_button = false;
+
+// Logic to prevent the player from moving whenever a cutscene plays
 for (var _i=0; _i < instance_number(obj_interactable); _i++) {
 	var _obj = instance_find(obj_interactable, _i);
 	if _obj.state.active {
@@ -10,48 +17,55 @@ for (var _i=0; _i < instance_number(obj_interactable); _i++) {
 
 if !(_active_instances) {
 	// Check what keys are pressed
-	var _key_right = keyboard_check(global.buttons.dpad_right);
-	var _key_up = keyboard_check(global.buttons.dpad_up);
-	var _key_left = keyboard_check(global.buttons.dpad_left);
-	var _key_down = keyboard_check(global.buttons.dpad_down);
+	_key_right = keyboard_check(global.buttons.dpad_right);
+	_key_up = keyboard_check(global.buttons.dpad_up);
+	_key_left = keyboard_check(global.buttons.dpad_left);
+	_key_down = keyboard_check(global.buttons.dpad_down);
 
-	var _b_button = keyboard_check_pressed(ord("X"));
+	_b_button = keyboard_check_pressed(ord("X"));
+}
 
-	// Only process movement inputs on frames in which Constance is on a square
-	if ((x+GRID_SIZE/2) % GRID_SIZE == 0) & ((y+GRID_SIZE/2) % GRID_SIZE == 0) {
+// Only process movement inputs on frames in which Constance is on a square
+if ((x+GRID_SIZE/2) % GRID_SIZE == 0) & ((y+GRID_SIZE/2) % GRID_SIZE == 0) {
+	speed = 0;
+	if _key_right {
+		if ( not collision_point(x+GRID_SIZE, y, obj_wall, false, true) ) { speed = move_speed; }
+		sprite_index = spr_constance_right;
+		direction = 0;
+	} else if _key_up {
+		if ( not collision_point(x, y - GRID_SIZE, obj_wall, false, true) ) { speed = move_speed; }
+		direction = 90;
+		sprite_index = spr_constance_up;
+	} else if _key_left {
+		if ( not collision_point(x - GRID_SIZE, y, obj_wall, false, true) ) { speed = move_speed; }
+		direction = 180;
+		sprite_index = spr_constance_left;
+	} else if _key_down {
+		if ( not collision_point(x, y + GRID_SIZE, obj_wall, false, true) ) { speed = move_speed; }
+		direction = 270;
+		sprite_index = spr_constance_down;
+	} else {
 		speed = 0;
-		if _key_right {
-			if ( not collision_point(x+GRID_SIZE, y, obj_wall, false, true) ) { speed = move_speed; }
-			sprite_index = spr_constance_right;
-			direction = 0;
-		} else if _key_up {
-			if ( not collision_point(x, y - GRID_SIZE, obj_wall, false, true) ) { speed = move_speed; }
-			direction = 90;
-			sprite_index = spr_constance_up;
-		} else if _key_left {
-			if ( not collision_point(x - GRID_SIZE, y, obj_wall, false, true) ) { speed = move_speed; }
-			direction = 180;
-			sprite_index = spr_constance_left;
-		} else if _key_down {
-			if ( not collision_point(x, y + GRID_SIZE, obj_wall, false, true) ) { speed = move_speed; }
-			direction = 270;
-			sprite_index = spr_constance_down;
-		} else {
-			speed = 0;
-		}
 	}
+}
 
-	if (speed == 0) {
-		sprite_index = spr_constance_idle;
-		image_index = direction/90;
-	}
+// Idle logic
+if (speed == 0) {
+	sprite_index = spr_constance_idle;
+	image_index = direction/90;
+}
 
-	// FOR ACTIVATING OBJECTS
-	var _fudge_x = cos(direction*pi/180);
-	var _fudge_y = sin(direction*pi/180);
+// FOR ACTIVATING OBJECTS
+var _fudge_x = cos(direction*pi/180);
+var _fudge_y = sin(direction*pi/180);
 
-	if (_b_button && speed = 0) {
-        current_spell.effect()
-	}
-	
+if (_b_button) {
+    current_spell.effect()
+}
+
+// CONCERNING THE COLLECTION OF RARIUM
+var _rarium = instance_place(x,y, obj_rarium);
+if (_rarium != noone) {
+	instance_destroy(_rarium);	
+	obj_game.state.rarium_count += 1;
 }

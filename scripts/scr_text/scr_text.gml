@@ -5,6 +5,14 @@
 // Scripts other than scr_text included on this page are intended to be
 // used as arguments for _methods in scr_text
 
+// Because of a limitation with GameMaker, whenever writing methods for 
+// obj_textbox to execute, we must store function inputs into state variables
+// in order for those methods to function as intended
+
+// Because of a quirk with state variables I don't quite understand, when transferring
+// function arguments into state variables, take care not to reuse state variables between
+// any of the scripts!
+
 /// @function				scr_text(_sprite, _image, _text, _methods)
 /// @param _sprite			The sprite to use
 /// @param {index}	_image	The image to use for the given sprite. Set to 0 when _sprite == noone. 
@@ -42,6 +50,21 @@ function scr_draw_sprite(_spr, _img, _x, _y){
 	}
 	return _method
 };
+
+function scr_draw_bg(_bg, _img) {
+	show_debug_message("scr_draw_bg received arguments: (" + string(_bg) +  "," + string(_img) + ")");
+	f_bg = _bg;
+	f_img = _img;
+	
+	show_debug_message("scr_draw_bg processed arguments: (" + string(f_bg) +  "," + string(f_img) + ")");
+	var _method = function() {
+		if (instance_number(obj_background) > 0) {
+			show_debug_message("scr_draw_bg: obj_background to draw " + string(f_bg));
+			obj_background.bg_to_draw = obj_textbox.f_bg;
+		}
+	}
+	return _method;
+}
 
 /// @function		scr_force_go()
 /// @description	Forces scr_text text to *not* wait for player input before advancing

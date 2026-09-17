@@ -7,7 +7,10 @@ var _tries = 0;
 var _target_position_x = 8;
 var _target_position_y = 8;
 
-if (timer % 1 == 0) {
+var _camera_x = camera_get_view_x(view_camera[0]);
+var _camera_y = camera_get_view_y(view_camera[0]);
+
+if (timer % 1 == 0) && ((instance_number(obj_constance) < 1) || (obj_constance.speed == 0)) {
 	while ((!_valid_position) && (_tries < 4)) {
 		var _grid_test_x = grid_x;
 		var _grid_test_y = grid_y;
@@ -35,17 +38,17 @@ if (timer % 1 == 0) {
 				break;
 		}
 		
-		show_debug_message("SETTING _grid_test: (" + string(_grid_test_x) + "," + string(_grid_test_y) + ")"); 
+		// show_debug_message("SETTING _grid_test: (" + string(_grid_test_x) + "," + string(_grid_test_y) + ")"); 
 
-		_target_position_x = GRID_SIZE*_grid_test_x + GRID_SIZE/2;
-		_target_position_y = GRID_SIZE*_grid_test_y + GRID_SIZE/2;
+		_target_position_x = _camera_x + GRID_SIZE*_grid_test_x + GRID_SIZE/2;
+		_target_position_y = _camera_y + GRID_SIZE*_grid_test_y + GRID_SIZE/2;
 	
 		if (
-		(_target_position_x == clamp(_target_position_x, 0, SCREEN_WIDTH)) && 
-		(_target_position_y == clamp(_target_position_y, 0, SCREEN_HEIGHT)) &&
+		(_target_position_x == clamp(_target_position_x, _camera_x, _camera_x + SCREEN_WIDTH)) && 
+		(_target_position_y == clamp(_target_position_y, _camera_y, _camera_y + SCREEN_HEIGHT)) &&
 		!position_meeting(_target_position_x, _target_position_y, obj_transition_block)
 		) {
-			show_debug_message("FOUND VALID POSITION AT (" + string(_target_position_x) + "," + string(_target_position_y) + ")");
+			// show_debug_message("FOUND VALID POSITION AT (" + string(_target_position_x) + "," + string(_target_position_y) + ")");
 			_valid_position = true;
 			grid_x = _grid_test_x;
 			grid_y = _grid_test_y;
@@ -61,8 +64,19 @@ if (timer % 1 == 0) {
 		instance_create_depth(_target_position_x, _target_position_y, scr_front(), obj_transition_block);
 	} else {
 		// If we didn't find a valid position, we must have run out of places to look!
-		show_debug_message("DESTROYING OBJ_TRANSITION");
-		room_goto(target_room);
+		// show_debug_message("DESTROYING OBJ_TRANSITION");
+		if variable_instance_exists(self, "end_method") {
+			end_method();
+			instance_destroy(obj_transition_block);
+			instance_destroy();
+		}
+		
+		if (target_room) {
+			room_goto(target_room);
+		} else if variable_instance_exists(self, "target_text_id") && (target_text_id != noone) {
+			scr_textbox_create(target_text_id);	
+		}
+		
 		instance_destroy(obj_transition_block);
 		instance_destroy();
 	}

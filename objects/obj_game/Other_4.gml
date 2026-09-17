@@ -21,6 +21,10 @@ switch (room) {
 	case rm_cutscene_intro:
 		global.dictionary = scr_dict_intro;
 		break;
+	
+	default:
+		global.dictionary = scr_dict_ingame;
+		break;
 }
 
 if (room == rm_parent_level) {
@@ -37,6 +41,8 @@ if (room == rm_parent_level) {
 		scr_textbox_create("intro");
 		obj_music.change_music(mus_constance);
 	}
+} else if (room == rm_title) {
+	obj_music.change_music(mus_constance);
 }
 	
 //	if !(state.flags.shop_convo) { scr_textbox_create("shop") };	

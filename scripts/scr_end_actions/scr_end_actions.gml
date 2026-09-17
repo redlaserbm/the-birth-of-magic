@@ -119,6 +119,21 @@ function scr_room_goto(_name, _instant = false){
 	}
 }
 
+// 
+function scr_scene_transition(_bg = noone) {
+	e_bg = _bg;
+	var _method = function() {
+		show_debug_message("Called scr_scene_transition!");
+		e_method = function() {
+			if instance_number(obj_background) > 0 {
+				obj_background.bg_to_draw = e_bg;
+			}	
+		}
+		instance_create_depth(0,0,0, obj_transition, {end_method: e_method});
+	}
+	array_push(end_action, _method);
+}
+
 function scr_flag(_name, _instant = false, _value = true){
 	
 	hash = variable_get_hash(_name);

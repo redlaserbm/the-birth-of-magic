@@ -9,7 +9,11 @@ transition_time = 60;
 timer = 0;
 
 if !variable_instance_exists(self, "target_room") {
-	target_room = rm_main_menu;	
+	target_room = noone;	
+}
+
+if !variable_instance_exists(self, "target_text_id") {
+	target_text_id = noone;	
 }
 
 // Dictates the placement of transition tiles for our cool transition
