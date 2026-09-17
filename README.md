@@ -25,12 +25,12 @@ When Constance arrives at the cave, they quickly find and obtain the rarium, but
 Constance fights their way out of the cave, defeating Imani and her lackeys, returning to Lagrange in a rather stressful state.
 
 ## Credits*
-Game Design - SpoonOil
-Level Design - SpoonOil
-Programming - redlaserbm, SpoonOil
-Scenario Writing - redlaserbm
-Character Design - redlaserbm, icyywifie
-Dialogue Writing - redlaserbm
-Art - redlaserbm
-Music - redlaserbm
+- Game Design - SpoonOil
+- Level Design - SpoonOil
+- Programming - redlaserbm, SpoonOil
+- Scenario Writing - redlaserbm
+- Character Design - redlaserbm, icyywifie
+- Dialogue Writing - redlaserbm
+- Art - redlaserbm
+- Music - redlaserbm
 
