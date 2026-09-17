@@ -96,9 +96,9 @@ if state.active && (instance_number(obj_transition) < 1 && instance_number(obj_b
 		if portrait[page] != noone {
 			// Constance will be drawn on the left, others will be drawn on the right
 			if (portrait[page] == pt_constance) {
-				draw_sprite_ext(portrait[page], image[page], 0, 144-40-64, 1.0, 1.0, 0, c_white, 1);
+				draw_sprite_ext(portrait[page], image[page], _textbox_x + 0, _textbox_y + 144-40-64, 1.0, 1.0, 0, c_white, 1);
 			} else {
-				draw_sprite_ext(portrait[page], image[page], 160-64, 144-40-64, 1.0, 1.0, 0, c_white, 1);	
+				draw_sprite_ext(portrait[page], image[page], _textbox_x + 160-64, _textbox_y + 144-40-64, 1.0, 1.0, 0, c_white, 1);	
 			}
 		}
 	

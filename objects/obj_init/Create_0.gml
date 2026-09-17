@@ -7,7 +7,8 @@ objects = [
 	// obj_logger, 
 	// obj_itemizer, 
 	// obj_map, 
-	obj_music];
+	obj_music,
+	obj_background];
 
 for (var _i = 0; _i < array_length(objects); _i++) {
 	if (instance_number(objects[_i]) < 1) {
