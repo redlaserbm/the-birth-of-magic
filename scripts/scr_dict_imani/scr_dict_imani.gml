@@ -13,9 +13,6 @@ function scr_dict_imani(_text_id){
 			scr_text(pt_lackey, 1, "*Sigh*... as you wish, Imani.");
 			scr_text(pt_imani, 1, "Thank you!");
 			scr_goto("convo_1");
-			
-			scr_text(pt_imani, 1, "I wonder what I can do with this element...",[scr_draw_bg(bg_rarium, 0)]);
-			scr_transition();
 			break;
 			
 		case("convo_1"):
