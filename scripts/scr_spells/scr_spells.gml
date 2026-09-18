@@ -80,11 +80,11 @@ function swapGuard() {
             var tempx = x
             var tempy = y
             //offset x's since constance is centered
-            x = guard.x + GRID_SIZE/2
-            y = guard.y + GRID_SIZE/2
+            x = guard.x 
+            y = guard.y 
             
-            guard.x = tempx - GRID_SIZE/2
-            guard.y = tempy - GRID_SIZE/2
+            guard.x = tempx
+            guard.y = tempy 
         }
     }
 }
