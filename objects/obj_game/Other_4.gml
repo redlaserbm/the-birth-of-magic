@@ -22,7 +22,11 @@ switch (room) {
 		global.dictionary = scr_dict_intro;
 		break;
     
-    case rm_end:
+    case rm_cutscene_imani:
+        global.dictionary = scr_dict_imani;
+        break;
+    
+    case rm_cutscene_end:
         global.dictionary = scr_dict_end;
         break;
 	
@@ -45,12 +49,19 @@ if (room == rm_parent_level) {
 		scr_textbox_create("intro");
 		obj_music.change_music(mus_constance);
 	}
-} else if (room == rm_end) {
-    scr_textbox_create("convo");
+} else if (room == rm_cutscene_end) {
+    alarm[2] = 120; // Trigger textbox convo after this timer runs out.
     obj_music.change_music(mus_imani);
     
 } else if (room == rm_title) {
 	obj_music.change_music(mus_constance);
+} else if (room == rm_credits) {
+    instance_create_depth(0,0,0,obj_credits);
+} else if (room == rm_cutscene_imani) {
+    scr_textbox_create("meet_imani");
+    obj_music.change_music(mus_mysterious);
+} else if (room == rm_dummy_puzzle) {
+    obj_music.change_music(mus_caves);
 }
 	
 //	if !(state.flags.shop_convo) { scr_textbox_create("shop") };	

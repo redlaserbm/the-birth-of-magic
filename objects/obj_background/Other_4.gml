@@ -1,0 +1,1 @@
+bg_to_draw = noone;

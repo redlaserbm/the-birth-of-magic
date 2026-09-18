@@ -52,18 +52,21 @@ function scr_draw_sprite(_spr, _img, _x, _y){
 };
 
 function scr_draw_bg(_bg, _img) {
-	show_debug_message("scr_draw_bg received arguments: (" + string(_bg) +  "," + string(_img) + ")");
-	f_bg = _bg;
-	f_img = _img;
-	
-	show_debug_message("scr_draw_bg processed arguments: (" + string(f_bg) +  "," + string(f_img) + ")");
-	var _method = function() {
-		if (instance_number(obj_background) > 0) {
-			show_debug_message("scr_draw_bg: obj_background to draw " + string(f_bg));
-			obj_background.bg_to_draw = obj_textbox.f_bg;
-		}
-	}
-	return _method;
+	var _state = {
+        bg: _bg,
+        img: _img
+    };
+
+    return method(_state, function() {
+        if (instance_number(obj_background) > 0) {
+            //if (global.debug) {
+                //show_debug_message(
+                    //"scr_draw_bg: obj_background to draw " + string(bg)
+                //);
+            //}
+            obj_background.bg_to_draw = bg;
+        }
+    });
 }
 
 /// @function		scr_force_go()
