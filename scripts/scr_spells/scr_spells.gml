@@ -41,8 +41,8 @@ function dropPebble() {
             return
         }
         
-        show_debug_message(["pebble dropped at ", pebble_pos_x, ", ", pebble_pos_x])
-        var pebble = instance_create_layer(pebble_pos_x, pebble_pos_x, "Instances", obj_pebble)
+        show_debug_message($"pebble dropped at ({x}, {y})")
+        var pebble = instance_create_layer(pebble_pos_x, pebble_pos_y, "Instances", obj_pebble)
     }
 }
 
@@ -51,8 +51,8 @@ function levitatePebble() {
         var pebble = obj_constance.search_forward(obj_pebble)
         
         if (pebble != noone) {
-            // pebble.activate()
-            show_debug_message($"pebble at {pebble.x}, {pebble.y} activated!");
+            pebble.activate()
+            show_debug_message($"pebble at {pebble} activated!");
         }
     }
 }
@@ -76,10 +76,10 @@ function swapGuard() {
     with obj_constance {
         var guard = obj_constance.search_forward(obj_guard) 
         
-        if (guard != noone) { // need to add guard clause for pushed guard
+        if (guard != noone && !guard.being_pushed) { 
             var tempx = x
             var tempy = y
-            //offset x's since constance is centered
+
             x = guard.x 
             y = guard.y 
             

@@ -11,5 +11,22 @@ debug = false;
 
 target_x = x;
 target_y = y;
+walking = false;
+
 
 subimg = 0;
+
+
+// Flags
+
+being_pushed = false;
+
+function walk_to_location(_x, _y) {
+    show_debug_message($"guard walking from {x}, {y} to {_x}, {_y}")
+    if (_x != x && _y != y) return; 
+    walking = true
+    target_x = _x
+    target_y = _y
+    show_debug_message($"target changed to {target_x}, {target_y}, walking = {walking}")
+
+}
