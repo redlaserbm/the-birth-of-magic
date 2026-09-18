@@ -21,6 +21,10 @@ switch (room) {
 	case rm_cutscene_intro:
 		global.dictionary = scr_dict_intro;
 		break;
+    
+    case rm_end:
+        global.dictionary = scr_dict_end;
+        break;
 	
 	default:
 		global.dictionary = scr_dict_ingame;
@@ -41,6 +45,10 @@ if (room == rm_parent_level) {
 		scr_textbox_create("intro");
 		obj_music.change_music(mus_constance);
 	}
+} else if (room == rm_end) {
+    scr_textbox_create("convo");
+    obj_music.change_music(mus_imani);
+    
 } else if (room == rm_title) {
 	obj_music.change_music(mus_constance);
 }
