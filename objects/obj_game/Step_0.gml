@@ -14,7 +14,8 @@ if (save_key) {
 };
 
 // FOR TRACKING CERTAIN REAL-TIME EVENT TRIGGERS
-if (state.rarium_count > 0 && !state.flags.obtained_first_rarium) {
+// TODO: Rather than have a cutscene trigger on first rarium get, just have a dedicated cutscene room
+if (state.rarium_count > 0 && !state.flags.obtained_first_rarium && false) {
 	state.flags.obtained_first_rarium = true;
 	instance_create_depth(
 		camera_get_view_x(view_camera[0]),

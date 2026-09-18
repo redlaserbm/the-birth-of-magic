@@ -1,0 +1,1 @@
+// This object, if placed in a level, is such that it cannot be walked on, but things can pass through it!
