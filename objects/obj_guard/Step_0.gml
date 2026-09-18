@@ -85,21 +85,22 @@ if (_in_front_1 || _in_front_2) {
     
 }
 
-var _walk_forward = keyboard_check_pressed(ord("C"));
 
-if (_walk_forward) {
-    // Round to the nearest eights place (8, 16, 24, etc) 
-    target_x = (GRID_SIZE/2)*round((2/GRID_SIZE)*(x + cos(direction*pi/180)*GRID_SIZE));
-    target_y = (GRID_SIZE/2)*round((2/GRID_SIZE)*(y - sin(direction*pi/180)*GRID_SIZE));
-    _walk_forward = false;
-}
+
 
 // This *probably* doesn't need to be fudged in any way
-if((x != target_x) || (y != target_y)) {
+if(((x != target_x) || (y != target_y)) && walking) {
+    direction = point_direction(x, y, target_x, target_y) 
     speed = move_speed;
 } else {
     speed = 0;
+    walking = false;
 }
+
+if (keyboard_check_pressed(ord("C"))) { // walk forward macro
+    walk_to_location(x + lengthdir_x(GRID_SIZE, direction), y + lengthdir_y(GRID_SIZE, direction))
+}
+
 
 // Draw the correct idle sprite depending on which direction the guard is facing in
 image_index = floor(direction/90);

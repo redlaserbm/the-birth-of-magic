@@ -1,5 +1,6 @@
 target.x = x
 target.y = y
+target.being_pushed = true
 
 //check and manage collisions
 
@@ -11,8 +12,9 @@ with target {
     if (wall != noone) {
         speed = 0
         show_debug_message("pushed guard hit a wall!")
-        x = wall.x + lengthdir_x(GRID_SIZE, other.direction + 180)
+        x = wall.x + lengthdir_x(GRID_SIZE, other.direction + 180) // centered vs edge origin
         y = wall.y + lengthdir_y(GRID_SIZE, other.direction + 180)
+        being_pushed = false
         instance_destroy(other)
     }
 }

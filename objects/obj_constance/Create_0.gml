@@ -9,17 +9,17 @@ function search_forward(target_obj, distance = 1, recurse = true) {
     var search_y = y + lengthdir_y(distance*GRID_SIZE, direction)
     
     if (search_x > room_width || search_x < 0 || search_y > room_height || search_y < 0) {
-        return noone
+        return noone;
     }
     
     if (place_meeting(search_x, search_y, obj_wall)) {
-        return noone
+        return noone;
     }
     
     var hit = instance_position(search_x, search_y, target_obj)
-    if (hit != noone) return hit 
+    if (hit != noone) return hit; 
     
-    if (!recurse) return null
+    if (!recurse) return noone;
     
     return search_forward(target_obj, distance+1, recurse)
 }
