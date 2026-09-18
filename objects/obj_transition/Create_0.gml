@@ -25,3 +25,11 @@ radians = 0;
 // indexes_to_draw = [];
 
 show_debug_message("CREATED OBJ_TRANSITION");
+
+audio_play_sound(sfx_transition, 1, false);
+
+if (instance_number(obj_music) > 0) {
+    obj_music.bullshit_multiplier = 0;
+}
+
+alarm_has_been_set = false;

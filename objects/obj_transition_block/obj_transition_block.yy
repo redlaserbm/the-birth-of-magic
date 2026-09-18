@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_transition_block",
-    "path":"sprites/spr_transition_block/spr_transition_block.yy",
+    "name":"spr_square_dark_blurple",
+    "path":"sprites/spr_square_dark_blurple/spr_square_dark_blurple.yy",
   },
   "spriteMaskId":null,
   "visible":true,

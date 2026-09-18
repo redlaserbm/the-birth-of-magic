@@ -1,0 +1,1 @@
+draw_sprite(spr_sword, floor(init_direction/90), x, y);
