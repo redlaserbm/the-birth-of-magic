@@ -42,7 +42,7 @@ function scr_dict_intro(_text_id){
 			scr_text(pt_constance, 1, "Yes, ma'am!");
 			
 			// After the initial cutscene, go to the first level.
-			scr_room_goto(rm_keylock);
+			scr_room_goto(room_next(room));
 			break;
 	}
 }

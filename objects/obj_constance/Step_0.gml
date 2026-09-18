@@ -23,8 +23,8 @@ if !(_active_instances) {
 	_key_left = keyboard_check(global.buttons.dpad_left);
 	_key_down = keyboard_check(global.buttons.dpad_down);
 
-	_b_button = keyboard_check_pressed(ord("X"))
-	_a_button = keyboard_check_pressed(ord("Z"))
+	_b_button = keyboard_check_pressed(global.buttons.b_button);
+	_a_button = keyboard_check_pressed(global.buttons.a_button);
 }
 
 // Only process movement inputs on frames in which Constance is on a square
@@ -61,10 +61,16 @@ if (speed == 0) {
 var _fudge_x = cos(direction*pi/180);
 var _fudge_y = sin(direction*pi/180);
 
-if (_b_button && speed = 0) {
+if (_b_button && speed = 0 && obj_game.state.rarium_count >= current_spell.cost) {
     //cast
     show_debug_message($"casting: {current_spell.name}")
+    
+    obj_game.state.rarium_count -= current_spell.cost;
+    
     current_spell.effect()
+    if !is_undefined(current_spell.sfx) {
+        audio_play_sound(current_spell.sfx, 1, false);
+    }
 }
 
 if (_a_button) {

@@ -17,6 +17,10 @@ switch (room) {
 	case rm_parent_cutscene:
 		global.dictionary = scr_dict_act_4;
 		break;
+    
+    case rm_cutscene_rarium:
+        global.dictionary = scr_dict_rarium;
+        break;
 		
 	case rm_cutscene_intro:
 		global.dictionary = scr_dict_intro;
@@ -36,7 +40,7 @@ switch (room) {
 }
 
 if (room == rm_parent_level) {
-	obj_music.change_music(mus_wishing_grounds);	
+    
 } else if (room == rm_parent_cutscene) {
 	
 	if !(state.flags.act4_convo_start) { 
@@ -61,6 +65,11 @@ if (room == rm_parent_level) {
     scr_textbox_create("meet_imani");
     obj_music.change_music(mus_mysterious);
 } else if (room == rm_dummy_puzzle) {
+    obj_music.change_music(mus_caves);
+} else if (room == rm_cutscene_rarium) {
+    scr_textbox_create("rarium_get");
+    obj_music.change_music(mus_mysterious);
+} else if (room == rm_dummy_puzzle_1) {
     obj_music.change_music(mus_caves);
 }
 	

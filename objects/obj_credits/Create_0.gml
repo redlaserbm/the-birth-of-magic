@@ -3,7 +3,7 @@ scr_activate();
 
 credits = [
     ["Executive Producer", ["redlaserbm"]],
-    ["Game Design", ["SpoonOil"]],
+    ["Gameplay Concept", ["SpoonOil"]],
     ["Level Design", ["SpoonOil", "redlaserbm"]],
     ["Programming", ["SpoonOil", "redlaserbm"]],
     ["Character Design", ["redlaserbm", "icyywifie"]],

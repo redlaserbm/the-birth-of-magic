@@ -16,7 +16,7 @@ if (cut_music && instance_number(obj_music) > 0) {
 
 if (!processed_input_args) {
     processed_input_args = true;
-    if (target_room == rm_cutscene_imani || target_room == rm_cutscene_end) {
+    if (target_room == rm_cutscene_imani || target_room == rm_cutscene_end || target_room == rm_cutscene_rarium) {
         obj_music.change_music(noone);
     }
 }
