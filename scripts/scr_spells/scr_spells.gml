@@ -60,7 +60,7 @@ function levitatePebble() {
 
 function pushGuard() {
     with obj_constance {
-        var guard = obj_constance.search_forward(obj_npc_test) //swap with guard
+        var guard = obj_constance.search_forward(obj_guard)
         
         if (guard != noone) {
             var PUSH_FORCE = 4
@@ -74,7 +74,7 @@ function pushGuard() {
 
 function swapGuard() {
     with obj_constance {
-        var guard = obj_constance.search_forward(obj_npc_test) //swap with guard
+        var guard = obj_constance.search_forward(obj_guard) 
         
         if (guard != noone) { // need to add guard clause for pushed guard
             var tempx = x
