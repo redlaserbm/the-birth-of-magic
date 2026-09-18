@@ -5,6 +5,7 @@ var _key_up  = false;
 var _key_left = false;
 var _key_down = false;
 var _b_button = false;
+var _a_button = false;
 
 // Logic to prevent the player from moving whenever a cutscene plays
 for (var _i=0; _i < instance_number(obj_interactable); _i++) {
@@ -22,7 +23,8 @@ if !(_active_instances) {
 	_key_left = keyboard_check(global.buttons.dpad_left);
 	_key_down = keyboard_check(global.buttons.dpad_down);
 
-	_b_button = keyboard_check_pressed(ord("X"));
+	_b_button = keyboard_check_pressed(ord("X"))
+	_a_button = keyboard_check_pressed(ord("Z"))
 }
 
 // Only process movement inputs on frames in which Constance is on a square
@@ -59,8 +61,20 @@ if (speed == 0) {
 var _fudge_x = cos(direction*pi/180);
 var _fudge_y = sin(direction*pi/180);
 
-if (_b_button) {
+if (_b_button && speed = 0) {
+    //cast
+    show_debug_message($"casting: {current_spell.name}")
     current_spell.effect()
+}
+
+if (_a_button) {
+    //cycle spell
+    spell_index++;
+    if (spell_index == SPELL.END) spell_index = 0;
+    
+    current_spell = global.spell_dictionary[spell_index]
+    
+    show_debug_message($"Switching spell to: {current_spell.name}");
 }
 
 // CONCERNING THE COLLECTION OF RARIUM
