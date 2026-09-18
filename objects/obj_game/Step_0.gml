@@ -24,3 +24,13 @@ if (state.rarium_count > 0 && !state.flags.obtained_first_rarium) {
 		{target_text_id: "rarium_get"}
 		);
 }
+
+// FOR QUICKLY MOVING BETWEEN ROOMS
+if global.debug {
+    if keyboard_check_pressed(ord("Q")) {
+        room_goto_previous();
+    }
+    if keyboard_check_pressed(ord("E")) {
+        instance_create_depth(0,0,0,obj_transition, {target_room: room_next(room)});
+    }
+}

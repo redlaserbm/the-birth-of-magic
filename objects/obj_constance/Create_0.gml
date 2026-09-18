@@ -23,5 +23,3 @@ function search_forward(target_obj, distance = 1, recurse = true) {
     
     return search_forward(target_obj, distance+1, recurse)
 }
-        
-    

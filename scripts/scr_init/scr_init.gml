@@ -17,6 +17,8 @@ buttons = {
 	start: vk_enter
 };
 
+debug = true;
+
 // ### SPEAKERS ###
 
 // Puts the correct name to the correct speaker in dialogue
@@ -35,6 +37,10 @@ volume = {
 audio_sound_loop_start(mus_constance, 2.217);
 audio_sound_loop_end(mus_constance, 36.354); 
 
+
+audio_sound_loop_start(mus_caves, 0);
+
+audio_sound_loop_start(mus_imani, 17.068);
 // ### FONT ###
 
 // What font will we use for drawing text? What color should that font be?

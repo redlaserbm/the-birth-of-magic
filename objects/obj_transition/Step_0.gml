@@ -10,6 +10,17 @@ var _target_position_y = 8;
 var _camera_x = camera_get_view_x(view_camera[0]);
 var _camera_y = camera_get_view_y(view_camera[0]);
 
+if (cut_music && instance_number(obj_music) > 0) {
+    obj_music.bullshit_multiplier = 0;
+}
+
+if (!processed_input_args) {
+    processed_input_args = true;
+    if (target_room == rm_cutscene_imani || target_room == rm_cutscene_end) {
+        obj_music.change_music(noone);
+    }
+}
+
 if (timer % 1 == 0) && ((instance_number(obj_constance) < 1) || (obj_constance.speed == 0)) {
 	while ((!_valid_position) && (_tries < 4)) {
 		var _grid_test_x = grid_x;

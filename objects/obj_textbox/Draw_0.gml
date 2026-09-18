@@ -57,7 +57,7 @@ if state.active && (instance_number(obj_transition) < 1 && instance_number(obj_b
 	
 	// Display accompanying image with text (other than portrait) or more!
 	for (var _i = 0; _i < array_length(methods[page]); _i++) {
-		show_debug_message("Performing method " + string(_i) + " for page " + string(page));
+		// show_debug_message("Performing method " + string(_i) + " for page " + string(page));
 		methods[page][_i]();	
 	}
 	

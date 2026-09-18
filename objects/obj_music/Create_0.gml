@@ -21,7 +21,7 @@ if (state.bg_music_new != asset_get_index(audio_get_name(state.bg_music))) {
 // The idea is that when certain sound effects are playing, this should be set to 0.
 bullshit_multiplier = 1;
 
-music_fade_time = 1;
+music_fade_time = 0.1;
 
 change_music = function(_music, _fade_time = music_fade_time) {
 	state.bg_music_new = _music;
