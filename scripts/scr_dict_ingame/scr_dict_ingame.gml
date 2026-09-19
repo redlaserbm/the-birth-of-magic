@@ -3,21 +3,34 @@ function scr_dict_ingame(_text_id){
 	switch(_text_id){
 		
         case("tutorial_movement"):
-            scr_text(pt_narrator, 0, "Use the D-Pad (arrow keys) to move");
+            scr_text(pt_narrator, 0, "Use the D-Pad *arrow keys* to move");
             break;
         
         case("tutorial_guards"):
-            scr_text(pt_narrator, 0, "Guards will kill you if you enter their peripheral vision");
+            scr_text(pt_narrator, 0, "Guards will kill you if you enter their peripheral vision. Tread carefully.");
             break;
         
-        case("tutorial_2"):
+        case("tutorial_pebbles"):
+            scr_text(pt_narrator, 0, "You can use pebbles to lure guards out of their position.");
+            scr_text(pt_narrator, 0, "Press Z to switch between spells. Press X to cast a spell.");
+            scr_text(pt_narrator, 0, "For now, you have two spells.");
+            scr_text(pt_narrator, 0, "One lets you drop pebbles on the ground.");
+            scr_text(pt_narrator, 0, "The other lets you levitate those pebbles off of the ground.");
+            scr_text(pt_narrator, 0, "Levitated pebbles will draw the attention of guards.");
+            scr_text(pt_narrator, 0, "Levitation costs 1 rarium! You must spend rarium to cast most spells.");
+            scr_text(pt_narrator, 0, "The HUD displays your current rarium count and spell cost.");
+            scr_text(pt_narrator, 0, "If you get stuck, press the Start button *Enter* to restart the level.")
+            break;
+        
+        case("tutorial_rarium"):
             scr_text(pt_narrator, 0, "Rarium lets you cast spells to influence guard positioning.");
             scr_text(pt_narrator, 0, "Use the A button (Z key) to switch between spells.");
             scr_text(pt_narrator, 0, "Use the B button (X key) to cast a spell.");
             scr_text(pt_narrator, 0, "Casting spells costs rarium. You must have enough rarium to cast a spell.");
             scr_text(pt_narrator, 0, "The cost of the current spell displayed in pink text on the bottom-right.");
-            scr_text(pt_narrator, 0, "If you get stuck, press the Start button (Enter) to restart the level.")
+            
             break;
+        
         
 		// To trigger when Constance obtains rarium for the first time
 		case("rarium_get"):
