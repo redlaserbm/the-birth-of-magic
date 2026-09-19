@@ -1,0 +1,1 @@
+audio_play_sound(sfx_rarium_collect, 1, false);

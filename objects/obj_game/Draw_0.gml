@@ -65,7 +65,7 @@ if !(_active_instances) {
     
     // DRAWING THE CURRENT SPELL
     if (instance_number(obj_constance) > 0) {
-        var _spell_display_x = 2*_border;
+        var _spell_display_x = 2*_border + _camera_x;
         var _spell_display_width = string_width(obj_constance.current_spell.name);
         
         draw_sprite_stretched(

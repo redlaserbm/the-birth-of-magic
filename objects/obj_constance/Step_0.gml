@@ -6,6 +6,7 @@ var _key_left = false;
 var _key_down = false;
 var _b_button = false;
 var _a_button = false;
+var _start_button = false;
 
 // Logic to prevent the player from moving whenever a cutscene plays
 for (var _i=0; _i < instance_number(obj_interactable); _i++) {
@@ -25,6 +26,8 @@ if !(_active_instances) {
 
 	_b_button = keyboard_check_pressed(global.buttons.b_button);
 	_a_button = keyboard_check_pressed(global.buttons.a_button);
+    
+    _start_button = keyboard_check_pressed(global.buttons.start);
 }
 
 // Only process movement inputs on frames in which Constance is on a square
@@ -91,7 +94,7 @@ if (_rarium != noone) {
 }
 
 // CONSTANCE DIES IF THEY ARE HIT BY A SWORD
-if place_meeting(x,y,obj_sword) {
+if (place_meeting(x,y,obj_sword) || _start_button) {
     instance_destroy(self);
     audio_play_sound(sfx_hit_by_sword, 1, false);
     if (instance_number(obj_music) > 0) {
