@@ -43,6 +43,7 @@ switch (room) {
         );
         
         global.dictionary = scr_dict_ingame;
+        obj_music.change_music(mus_constance);	
         scr_textbox_create("tutorial_pebbles");
         break;
     

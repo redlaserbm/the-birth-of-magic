@@ -7,6 +7,8 @@ enum SPELL {
     END,
 }
 
+// Spells are now slowly given out over the course of the tutorial levels
+// See obj_game's room start event for more details 
 spell_dictionary = [
     //createSpell("Drop Pebble", 0, dropPebble, sfx_drop_pebble),
     //createSpell("Levitate", 1, levitatePebble, sfx_levitate),

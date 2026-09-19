@@ -6,7 +6,7 @@ function scr_dict_intro(_text_id){
 			scr_text(pt_narrator, 0, "Legend speaks of a material known as rarium which, if harvested by");
 			scr_text(pt_narrator, 0, "society, could allow for the free manipulation of the elements. ");
 			scr_text(pt_narrator, 0, "For a long time, adventurers, researchers, and explorers...");
-			scr_text(pt_narrator, 0, "around the world alike, have razed the lands for its existence...");
+			scr_text(pt_narrator, 0, "around the world alike, have searched the lands for its existence...");
 			scr_text(pt_narrator, 0, "only to come up empty-handed.");
 			scr_text(pt_narrator, 0, "Until now...");
 			
@@ -19,11 +19,11 @@ function scr_dict_intro(_text_id){
 			
 			scr_text(pt_narrator, 0, "You think to yourself about the danger...");
 			
-			scr_text(pt_constance, 1, "Gee. I wish I didn't have to do all of this \"saving the world\" nonsense.");
-			scr_text(pt_constance, 1, "I just wanted a paycheck and some time to myself...");
+			//scr_text(pt_constance, 1, "Gee. I wish I didn't have to do all of this \"saving the world\" nonsense.");
+			//scr_text(pt_constance, 1, "I just wanted a paycheck and some time to myself...");
 			
 			scr_text(pt_narrator, 0, "You didn't envision finding yourself at the center of a race for treasure...");
-			scr_text(pt_narrator, 0, "But it was the only work out there that gave half of a damn about you.");
+			scr_text(pt_narrator, 0, "But it was the only work out there that seemed to care about you.");
 			scr_text(pt_narrator, 0, "All that aside, now's not the time to show any doubts towards Lagrange.");
 			scr_text(pt_narrator, 0, "You collect your thoughts and deliver a statement of confidence.");
 			
