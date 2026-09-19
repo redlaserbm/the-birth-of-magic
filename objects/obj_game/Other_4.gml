@@ -31,6 +31,40 @@ switch (room) {
         scr_textbox_create("tutorial_guards");
         break;
     
+    case rm_tutorial_pebbles:
+        state.flags.obtained_first_rarium = true;
+        
+        // Introduce the first two spells of the game
+        array_insert(
+            global.spell_dictionary,
+            array_length(global.spell_dictionary),
+            createSpell("Drop Pebble", 0, dropPebble, sfx_drop_pebble),
+            createSpell("Levitate", 1, levitatePebble, sfx_levitate),
+        );
+        
+        global.dictionary = scr_dict_ingame;
+        scr_textbox_create("tutorial_pebbles");
+        break;
+    
+    case rm_tutorial_shove:
+        array_insert(
+            global.spell_dictionary,
+            array_length(global.spell_dictionary),
+            createSpell("Shove", 3, pushGuard, sfx_shove)
+        );
+        scr_textbox_create("tutorial_shove");
+        break;
+    
+    case rm_tutorial_swap:
+        array_insert(
+            global.spell_dictionary,
+            array_length(global.spell_dictionary),
+            createSpell("Swap", 5, swapGuard, sfx_swap)
+        );
+        scr_textbox_create("tutorial_swap");
+        break;
+        
+    
     case rm_cutscene_rarium:
         global.dictionary = scr_dict_rarium;
         break;

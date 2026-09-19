@@ -4,7 +4,9 @@ var _key_right = false;
 var _key_up  = false;
 var _key_left = false;
 var _key_down = false;
-var _b_button = false;
+var _b_button_released = false;
+var _b_button_held = false; 
+var _b_button_pressed = false;
 var _a_button = false;
 var _start_button = false;
 
@@ -24,7 +26,9 @@ if !(_active_instances) {
 	_key_left = keyboard_check(global.buttons.dpad_left);
 	_key_down = keyboard_check(global.buttons.dpad_down);
 
-	_b_button = keyboard_check_pressed(global.buttons.b_button);
+	_b_button_released = keyboard_check_released(global.buttons.b_button);
+    _b_button_held = keyboard_check(global.buttons.b_button);
+    _b_button_pressed = keyboard_check_pressed(global.buttons.b_button);
 	_a_button = keyboard_check_pressed(global.buttons.a_button);
     
     _start_button = keyboard_check_pressed(global.buttons.start);
@@ -52,6 +56,10 @@ if ((x+GRID_SIZE/2) % GRID_SIZE == 0) & ((y+GRID_SIZE/2) % GRID_SIZE == 0) {
 	} else {
 		speed = 0;
 	}
+    
+    if (_b_button_held) {
+        speed = 0;
+    }
 }
 
 // Idle logic
@@ -64,26 +72,32 @@ if (speed == 0) {
 var _fudge_x = cos(direction*pi/180);
 var _fudge_y = sin(direction*pi/180);
 
-if (_b_button && speed = 0 && obj_game.state.rarium_count >= current_spell.cost) {
-    //cast
-    show_debug_message($"casting: {current_spell.name}")
-    
-    obj_game.state.rarium_count -= current_spell.cost;
-    
-    current_spell.effect()
-    if !is_undefined(current_spell.sfx) {
-        audio_play_sound(current_spell.sfx, 1, false);
+if (obj_game.state.flags.obtained_first_rarium) {
+    if (current_spell == noone) {
+        current_spell = global.spell_dictionary[spell_index] 
     }
-}
-
-if (_a_button) {
-    //cycle spell
-    spell_index++;
-    if (spell_index == SPELL.END) spell_index = 0;
     
-    current_spell = global.spell_dictionary[spell_index]
+    if (_b_button_released && speed = 0 && obj_game.state.rarium_count >= current_spell.cost && grace_period) {
+        //cast
+        show_debug_message($"casting: {current_spell.name}")
+        
+        obj_game.state.rarium_count -= current_spell.cost;
+        
+        current_spell.effect()
+        if !is_undefined(current_spell.sfx) {
+            audio_play_sound(current_spell.sfx, 1, false);
+        }
+    }
     
-    show_debug_message($"Switching spell to: {current_spell.name}");
+    if (_a_button) {
+        //cycle spell
+        spell_index++;
+        if (spell_index >= array_length(global.spell_dictionary)) spell_index = 0;
+        
+        current_spell = global.spell_dictionary[spell_index]
+        
+        show_debug_message($"Switching spell to: {current_spell.name}");
+    }
 }
 
 // CONCERNING THE COLLECTION OF RARIUM
@@ -101,4 +115,8 @@ if (place_meeting(x,y,obj_sword) || _start_button) {
         obj_music.bullshit_multiplier = 0;
     }
     obj_game.alarm[1] = 60;
+}
+
+if ((instance_number(obj_textbox) < 1) && _b_button_pressed) {
+    grace_period = true;
 }

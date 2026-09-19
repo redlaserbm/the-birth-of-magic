@@ -19,7 +19,7 @@ for (var _i=0; _i < instance_number(obj_interactable); _i++) {
 	}
 };
 
-if !(_active_instances) { 
+if (!(_active_instances) && state.flags.obtained_first_rarium){ 
     
     // DRAWING THE RARIUM COUNTER
     // Compute the height/width of the rarium counter and its location

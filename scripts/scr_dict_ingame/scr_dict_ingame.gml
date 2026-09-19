@@ -10,7 +10,14 @@ function scr_dict_ingame(_text_id){
             scr_text(pt_narrator, 0, "Guards will kill you if you enter their peripheral vision");
             break;
         
-        case("tutorial_2"):
+        case("tutorial_pebbles"):
+            scr_text(pt_narrator, 0, "You can use pebbles to lure guards out of their position.");
+            scr_text(pt_narrator, 0, "Press X to place a pebble in front of you. Then...");
+            scr_text(pt_narrator, 0, "Use the LEVITATE spell to draw the guard's attention to the pebble.");
+            scr_text(pt_narrator, 0, "Levitation costs 1 rarium! Collect rarium before using spells.");
+            break;
+        
+        case("tutorial_rarium"):
             scr_text(pt_narrator, 0, "Rarium lets you cast spells to influence guard positioning.");
             scr_text(pt_narrator, 0, "Use the A button (Z key) to switch between spells.");
             scr_text(pt_narrator, 0, "Use the B button (X key) to cast a spell.");

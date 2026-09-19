@@ -30,7 +30,7 @@ state.flags = {
 	intro_convo_start: false,
 	act4_convo_start: false, // Set to true when the dialogue between Constance and Lagrange *after* Lagrange returns from recovering rarium is triggered.
 	
-	obtained_first_rarium: false // Set to true when the player obtains rarium for the first time.
+	obtained_first_rarium: false // Set to true when the player reaches the first level that requires rarium.
 };
 
 save_key = false;

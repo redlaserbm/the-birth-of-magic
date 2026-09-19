@@ -1,6 +1,12 @@
 move_speed = 1
 spell_index = SPELL.DROP_PEBBLE
-current_spell = global.spell_dictionary[spell_index]
+
+if array_length(global.spell_dictionary) > 0 {
+    current_spell = global.spell_dictionary[spell_index] 
+} else { 
+    current_spell = noone;
+} 
+
 
 
 /// recursive search for any object in faced direction!
@@ -23,3 +29,7 @@ function search_forward(target_obj, distance = 1, recurse = true) {
     
     return search_forward(target_obj, distance+1, recurse)
 }
+
+// This is a workaround for an issue which would cause the player to always place
+// a pebble at the start of the level.
+grace_period = false;

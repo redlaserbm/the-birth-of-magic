@@ -63,13 +63,13 @@ if (speed == 0) {
 var _in_front_1 = position_meeting(
     x + cos(direction*pi/180)*GRID_SIZE, 
     y - sin(direction*pi/180)*GRID_SIZE,
-    obj_constance
+    [obj_constance, obj_guard]
 );
 
 var _in_front_2 = position_meeting(
     x + 2*cos(direction*pi/180)*GRID_SIZE, 
     y - 2*sin(direction*pi/180)*GRID_SIZE,
-    obj_constance
+   [obj_constance, obj_guard]
 );
 
 if (_in_front_1 || _in_front_2) {
@@ -85,6 +85,12 @@ if (_in_front_1 || _in_front_2) {
     
 }
 
+
+// GUARDS DIE IF THEY ARE HIT BY A SWORD
+if (place_meeting(x,y,obj_sword)) {
+    instance_destroy(self);
+    audio_play_sound(sfx_hit_by_sword, 1, false);
+}
 
 
 
