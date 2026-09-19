@@ -16,7 +16,20 @@ switch (room) {
 		
 	case rm_parent_cutscene:
 		global.dictionary = scr_dict_act_4;
+        
+        scr_textbox_create("convo"); 
+		obj_music.change_music(mus_constance);	
 		break;
+    
+    case rm_tutorial_movement:
+        global.dictionary = scr_dict_ingame;
+        scr_textbox_create("tutorial_movement");
+        break;
+    
+    case rm_tutorial_guards:
+        global.dictionary = scr_dict_ingame;
+        scr_textbox_create("tutorial_guards");
+        break;
     
     case rm_cutscene_rarium:
         global.dictionary = scr_dict_rarium;
@@ -24,6 +37,9 @@ switch (room) {
 		
 	case rm_cutscene_intro:
 		global.dictionary = scr_dict_intro;
+        
+        scr_textbox_create("intro");
+		obj_music.change_music(mus_constance);
 		break;
     
     case rm_cutscene_imani:
@@ -41,18 +57,6 @@ switch (room) {
 
 if (room == rm_parent_level) {
     
-} else if (room == rm_parent_cutscene) {
-	
-	if !(state.flags.act4_convo_start) { 
-		scr_textbox_create("convo"); 
-		obj_music.change_music(mus_constance);	
-	};
-	
-} else if (room == rm_cutscene_intro) {
-	if !(state.flags.intro_convo_start) {
-		scr_textbox_create("intro");
-		obj_music.change_music(mus_constance);
-	}
 } else if (room == rm_cutscene_end) {
     alarm[2] = 120; // Trigger textbox convo after this timer runs out.
     obj_music.change_music(mus_imani);

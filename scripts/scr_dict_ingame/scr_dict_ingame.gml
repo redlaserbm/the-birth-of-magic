@@ -2,6 +2,23 @@ function scr_dict_ingame(_text_id){
 	
 	switch(_text_id){
 		
+        case("tutorial_movement"):
+            scr_text(pt_narrator, 0, "Use the D-Pad (arrow keys) to move");
+            break;
+        
+        case("tutorial_guards"):
+            scr_text(pt_narrator, 0, "Guards will kill you if you enter their peripheral vision");
+            break;
+        
+        case("tutorial_2"):
+            scr_text(pt_narrator, 0, "Rarium lets you cast spells to influence guard positioning.");
+            scr_text(pt_narrator, 0, "Use the A button (Z key) to switch between spells.");
+            scr_text(pt_narrator, 0, "Use the B button (X key) to cast a spell.");
+            scr_text(pt_narrator, 0, "Casting spells costs rarium. You must have enough rarium to cast a spell.");
+            scr_text(pt_narrator, 0, "The cost of the current spell displayed in pink text on the bottom-right.");
+            scr_text(pt_narrator, 0, "If you get stuck, press the Start button (Enter) to restart the level.")
+            break;
+        
 		// To trigger when Constance obtains rarium for the first time
 		case("rarium_get"):
 			scr_text(pt_constance, 0, "So this is that *magic* that Lagrange was talking about.", [scr_draw_bg(bg_rarium, 0)]);

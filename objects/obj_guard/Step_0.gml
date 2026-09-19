@@ -97,7 +97,7 @@ if(((x != target_x) || (y != target_y)) && walking) {
     walking = false;
 }
 
-if (keyboard_check_pressed(ord("C"))) { // walk forward macro
+if (keyboard_check_pressed(ord("C")) && global.debug) { // walk forward macro
     walk_to_location(x + lengthdir_x(GRID_SIZE, direction), y + lengthdir_y(GRID_SIZE, direction))
 }
 
