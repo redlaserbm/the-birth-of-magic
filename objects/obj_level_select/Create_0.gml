@@ -5,7 +5,7 @@ scr_activate();
 
 depth = scr_front();
 
-index = 0;
+index = array_length(obj_game.state.visited_rooms)-1;
 
 grace_timer = 0;
 
