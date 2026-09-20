@@ -20,6 +20,7 @@ if global.debug {
         room_goto_previous();
     }
     if keyboard_check_pressed(ord("E")) {
-        instance_create_depth(0,0,0,obj_transition, {target_room: room_next(room)});
+        room_goto_next();
+        // instance_create_depth(0,0,0,obj_transition, {target_room: room_next(room)});
     }
 }

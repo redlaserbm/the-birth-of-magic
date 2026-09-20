@@ -23,6 +23,9 @@ UNWALKABLE_TERRAIN = [obj_impassable, obj_guard, obj_pebble]
 
 being_pushed = false;
 
+falling_to_death = false;
+falling_timer = 0;
+
 function walk_to_location(_x, _y) {
     show_debug_message($"guard walking from {x}, {y} to {_x}, {_y}")
     if (_x != x && _y != y) return; 

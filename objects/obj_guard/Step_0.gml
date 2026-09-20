@@ -72,7 +72,7 @@ var _in_front_2 = position_meeting(
    [obj_constance, obj_guard]
 );
 
-if (_in_front_1 || _in_front_2) {
+if ((_in_front_1 || _in_front_2) && (!falling_to_death)) {
     if (instance_number(obj_sword) < 1) {
         instance_create_depth(
             x + 1.5*cos(direction*pi/180)*GRID_SIZE,

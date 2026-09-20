@@ -39,20 +39,21 @@ if !(_active_instances) {
 // Only process movement inputs on frames in which Constance is on a square
 if ((x+GRID_SIZE/2) % GRID_SIZE == 0) & ((y+GRID_SIZE/2) % GRID_SIZE == 0) {
 	speed = 0;
+    var _blockers = [obj_wall, obj_guard, obj_impassable];
 	if _key_right {
-		if ( not collision_point(x+GRID_SIZE, y, [obj_wall, obj_guard], false, true) ) { speed = move_speed; }
+		if ( not collision_point(x+GRID_SIZE, y, _blockers, false, true) ) { speed = move_speed; }
 		sprite_index = spr_constance_right;
 		direction = 0;
 	} else if _key_up {
-		if ( not collision_point(x, y - GRID_SIZE, [obj_wall, obj_guard], false, true) ) { speed = move_speed; }
+		if ( not collision_point(x, y - GRID_SIZE, _blockers, false, true) ) { speed = move_speed; }
 		direction = 90;
 		sprite_index = spr_constance_up;
 	} else if _key_left {
-		if ( not collision_point(x - GRID_SIZE, y,  [obj_wall, obj_guard], false, true) ) { speed = move_speed; }
+		if ( not collision_point(x - GRID_SIZE, y, _blockers, false, true) ) { speed = move_speed; }
 		direction = 180;
 		sprite_index = spr_constance_left;
 	} else if _key_down {
-		if ( not collision_point(x, y + GRID_SIZE, [obj_wall, obj_guard], false, true) ) { speed = move_speed; }
+		if ( not collision_point(x, y + GRID_SIZE, _blockers, false, true) ) { speed = move_speed; }
 		direction = 270;
 		sprite_index = spr_constance_down;
 	} else {
@@ -76,12 +77,17 @@ if (obj_game.state.flags.obtained_first_rarium) {
         current_spell = global.spell_dictionary[spell_index] 
     }
     
-    if (_b_button_released && speed = 0 && obj_game.state.rarium_count >= current_spell.cost && grace_period) {
+    if (_b_button_released && speed = 0 && grace_period) {
         //cast
-        show_debug_message($"casting: {current_spell.name}")
+        if (obj_game.state.rarium_count >= current_spell.cost) {
+            show_debug_message($"casting: {current_spell.name}");
         
         
-        current_spell.effect()
+            current_spell.effect();
+        } else {
+            audio_play_sound(sfx_not_enough_rarium, 1, false);
+        }
+        
 
     }
     

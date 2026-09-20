@@ -19,9 +19,11 @@ with target {
         x = wall.x + lengthdir_x(GRID_SIZE, other.direction + 180) // centered vs edge origin
         y = wall.y + lengthdir_y(GRID_SIZE, other.direction + 180)
         being_pushed = false
+        audio_play_sound(sfx_guard_hits_wall,1, false)
         instance_destroy(other)
         if (place_meeting(x, y, obj_impassable)) {
-            instance_destroy()
+            falling_to_death = true;
+            audio_play_sound(sfx_guard_falling,1,false);
         }
     }
 }
