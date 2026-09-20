@@ -10,8 +10,8 @@
   "name":"obj_guard",
   "overriddenProperties":[],
   "parent":{
-    "name":"Characters",
-    "path":"folders/Objects/Characters.yy",
+    "name":"Guards",
+    "path":"folders/Objects/Characters/Guards.yy",
   },
   "parentObjectId":null,
   "persistent":false,
