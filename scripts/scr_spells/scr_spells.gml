@@ -46,6 +46,7 @@ function dropPebble() {
         }
         
         show_debug_message($"pebble dropped at ({x}, {y})")
+        finishEffect()
         var pebble = instance_create_layer(pebble_pos_x, pebble_pos_y, "Instances", obj_pebble)
     }
 }
@@ -57,6 +58,8 @@ function levitatePebble() {
         if (pebble != noone) {
             pebble.activate()
             show_debug_message($"pebble at {pebble} activated!");
+            
+            finishEffect()
         }
     }
 }
@@ -72,6 +75,7 @@ function pushGuard() {
             pusher.target = guard
             pusher.direction = direction
             pusher.speed = PUSH_FORCE
+            finishEffect()
         }
     }
 }
@@ -89,7 +93,14 @@ function swapGuard() {
             
             guard.x = tempx
             guard.y = tempy 
+            finishEffect()
         }
     }
 }
-            
+
+function finishEffect() {
+     if !is_undefined(current_spell.sfx) {
+        audio_play_sound(current_spell.sfx, 1, false);
+     }
+     obj_game.state.rarium_count -= current_spell.cost;
+}              

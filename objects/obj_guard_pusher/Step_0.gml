@@ -1,3 +1,7 @@
+if (!instance_exists(target)) {
+    instance_destroy()
+    return
+}
 target.x = x
 target.y = y
 target.being_pushed = true
@@ -16,6 +20,9 @@ with target {
         y = wall.y + lengthdir_y(GRID_SIZE, other.direction + 180)
         being_pushed = false
         instance_destroy(other)
+        if (place_meeting(x, y, obj_impassable)) {
+            instance_destroy()
+        }
     }
 }
 
