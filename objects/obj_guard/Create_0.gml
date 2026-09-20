@@ -16,6 +16,8 @@ walking = false;
 
 subimg = 0;
 
+UNWALKABLE_TERRAIN = [obj_impassable, obj_guard, obj_pebble]
+
 
 // Flags
 
@@ -28,5 +30,4 @@ function walk_to_location(_x, _y) {
     target_x = _x
     target_y = _y
     show_debug_message($"target changed to {target_x}, {target_y}, walking = {walking}")
-
 }
