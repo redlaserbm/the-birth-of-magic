@@ -16,7 +16,7 @@ walking = false;
 
 subimg = 0;
 
-UNWALKABLE_TERRAIN = [obj_impassable, obj_guard]
+UNWALKABLE_TERRAIN = [obj_impassable, obj_guard, obj_pebble]
 
 
 // Flags
