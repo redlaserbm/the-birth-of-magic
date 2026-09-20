@@ -1,1 +1,1 @@
-direction = 180;
+direction = 270;
