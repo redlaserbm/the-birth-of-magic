@@ -85,6 +85,9 @@ switch (room) {
         scr_textbox_create("tutorial_swap");
         break;
         
+    case rm_shove_swap:
+        scr_textbox_create("tutorial_think");
+        break;
     
     case rm_cutscene_rarium:
         global.dictionary = scr_dict_rarium;

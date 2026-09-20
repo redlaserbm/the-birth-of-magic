@@ -95,6 +95,8 @@ if (obj_game.state.flags.obtained_first_rarium) {
         
         current_spell = global.spell_dictionary[spell_index]
         
+        audio_play_sound(sfx_scroll, 1, false);
+        
         show_debug_message($"Switching spell to: {current_spell.name}");
     }
 }
@@ -102,8 +104,8 @@ if (obj_game.state.flags.obtained_first_rarium) {
 // CONCERNING THE COLLECTION OF RARIUM
 var _rarium = instance_place(x,y, obj_rarium);
 if (_rarium != noone) {
-	instance_destroy(_rarium);	
-	obj_game.state.rarium_count += 1;
+    obj_game.state.rarium_count += _rarium.amount;
+	instance_destroy(_rarium);
 }
 
 // OPEN THE LEVEL SELECT MENU
