@@ -22,6 +22,11 @@ function scr_dict_ingame(_text_id){
             scr_text(pt_narrator, 0, "If you get stuck, press the Start button *Enter* to restart the level.")
             break;
         
+        case("tutorial_shove"):
+            scr_text(pt_narrator, 0, "The shove spell lets you shove guards out of position.");
+            scr_text(pt_narrator, 0, "This is useful when pebbles can't be safely used, but it costs 3 rarium.");
+            break;
+        
         case("tutorial_aiming"):
             scr_text(pt_narrator, 0, "You can aim your spells before casting them.");
             scr_text(pt_narrator, 0, "To aim, hold the X key and use the D-pad.");
