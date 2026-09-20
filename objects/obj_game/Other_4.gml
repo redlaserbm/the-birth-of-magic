@@ -8,6 +8,13 @@
 // The code uses multiple dictionaries for cleanliness sake. 
 // Go to Scripts/Dictionaries for more on this.
 
+state.room_cleared = false;
+scr_game_save();
+
+// Add the current room to the list of visited rooms, if needed
+if !(array_contains(state.visited_rooms, room)) && (room != rm_title) {
+    array_insert(state.visited_rooms, array_length(state.visited_rooms), room);
+}
 // Ensure game is reading dialogue from the correct dictionary
 switch (room) {
 	case rm_parent_level:
@@ -112,38 +119,17 @@ if (room == rm_parent_level) {
     obj_music.change_music(mus_caves);
 }
 	
-//	if !(state.flags.shop_convo) { scr_textbox_create("shop") };	
-
-//} else if (room == rm_courtyard) {
-	
-//	if !(state.flags.courtyard_convo_start) { scr_textbox_create("flashback")};
-	
-//} else if (room == rm_research) {
-	
-//	if !(state.flags.research_convo_start) { 
-//		show_debug_message("obj_game: Triggered textbox agi");
-//		scr_textbox_create("agi") 
-//	};	
-//} else if (room == rm_hallway) {
-	
-//	// The end conversation that triggers in the hallway depends on what Temmie did
-//	// to the researcher in the research lab.
-//	if !(state.flags.hallway_convo_start) {
-//		if (state.flags.researcher_threaten) {
-//			scr_textbox_create("epilogue_threaten");	
-//		} else if (state.flags.researcher_strangle) {
-//			scr_textbox_create("epilogue_strangle");	
-//		} else {
-//			scr_textbox_create("epilogue_standdown");	
-//		};
-//	};
-
-//} else if (room == rm_main_menu) {
-//	obj_music.change_music(mus_title);	
-//}
-
-// LASER NOTE: If i recall correctly, some of the code might be "bandaid" code that we
-// should either clean up look to eliminate for this project.
+// RARIUM COMPUTATION 
+// Compute the amount of rarium the player should have, and then give that amount to the player
+state.saved_rarium = 0;
+var _room = room_first;
+while (_room != room) {
+    if variable_struct_exists(state.net_rarium, _room) {
+        state.saved_rarium += state.net_rarium[$ _room];
+    } 
+    _room = room_next(_room);
+}
+state.rarium_count = state.saved_rarium;
 
 // Identify what the current room is using as a background sprite
 var _layer_id = layer_get_id("Background");

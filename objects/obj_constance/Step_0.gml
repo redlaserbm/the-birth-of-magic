@@ -9,6 +9,7 @@ var _b_button_held = false;
 var _b_button_pressed = false;
 var _a_button = false;
 var _start_button = false;
+var _select_button = false;
 
 // Logic to prevent the player from moving whenever a cutscene plays
 for (var _i=0; _i < instance_number(obj_interactable); _i++) {
@@ -32,6 +33,7 @@ if !(_active_instances) {
 	_a_button = keyboard_check_pressed(global.buttons.a_button);
     
     _start_button = keyboard_check_pressed(global.buttons.start);
+    _select_button = keyboard_check_pressed(global.buttons.select);
 }
 
 // Only process movement inputs on frames in which Constance is on a square
@@ -68,10 +70,7 @@ if (speed == 0) {
 	image_index = direction/90;
 }
 
-// FOR ACTIVATING OBJECTS
-var _fudge_x = cos(direction*pi/180);
-var _fudge_y = sin(direction*pi/180);
-
+// FOR SPELL CASTING
 if (obj_game.state.flags.obtained_first_rarium) {
     if (current_spell == noone) {
         current_spell = global.spell_dictionary[spell_index] 
@@ -105,6 +104,12 @@ var _rarium = instance_place(x,y, obj_rarium);
 if (_rarium != noone) {
 	instance_destroy(_rarium);	
 	obj_game.state.rarium_count += 1;
+}
+
+// OPEN THE LEVEL SELECT MENU
+// Admittedly, putting this here compromises functionality a bit, but makes the codebase easier to read
+if (_select_button && instance_number(obj_level_select) < 1 && array_length(obj_game.state.visited_rooms) > 0) {
+    instance_create_depth(0,0,0,obj_level_select);
 }
 
 // CONSTANCE DIES IF THEY ARE HIT BY A SWORD

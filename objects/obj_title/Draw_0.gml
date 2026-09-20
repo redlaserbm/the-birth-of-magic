@@ -9,9 +9,17 @@ if !setup {
 	draw_set_halign(fa_left);
 }
 
-if ((timer % 45) < 35) {
-	draw_text(4, SCREEN_HEIGHT - 12, "Press Start");	
-}
+// Draw menu options 
+var _vertical_spacing = 8;
+draw_text(12, SCREEN_HEIGHT - 20, "New Game");
+draw_text(12, SCREEN_HEIGHT - 20 + _vertical_spacing, "Continue");
+
+// Draw cursor
+draw_sprite(spr_pointer, 0, 2, SCREEN_HEIGHT - 20 + cursor_pos*_vertical_spacing + 1);
+
+//if ((timer % 45) < 35) {
+	//draw_text(4, SCREEN_HEIGHT - 12, "Press Start");	
+//}
 
 
 timer += 1;

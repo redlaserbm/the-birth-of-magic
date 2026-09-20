@@ -28,7 +28,7 @@ function scr_game_save(_slot = 0){
 	buffer_delete(_buffer);
 	
 	show_debug_message(_game_data);
-	instance_create_depth(0,0,0, obj_message, {display_text:"Game saved"});
+	// instance_create_depth(0,0,0, obj_message, {display_text:"Game saved"});
 	
 	//Display a message showing that the game was saved.
 	// obj_game.alarm[1] = 60;
@@ -95,10 +95,10 @@ function scr_game_build(_load_array) {
 	// If there was an active item at the time of saving, we must produce this active item
 	var _items = struct_get_names(_load_array);
 	for (var _i = 0; _i < array_length(_items); _i++) {
-		// show_debug_message("info");
-		// show_debug_message( _load_array[$ _items[_i]]);
-		// show_debug_message( _items[_i]);
-		if variable_struct_exists( _load_array[$ _items[_i]], "active") { 
+		show_debug_message("info");
+		show_debug_message( _load_array[$ _items[_i]]);
+		show_debug_message( _items[_i]);
+		if is_struct(_load_array[$ _items[_i]]) && variable_struct_exists( _load_array[$ _items[_i]], "active") { 
 			if _load_array[$ _items[_i]].active {
 				if _items[_i] == object_get_name(obj_textbox) {
 					// There are special instructions for obj_textbox because these special instructions allow us
@@ -122,27 +122,27 @@ function scr_game_build(_load_array) {
 					}
 				} else {
 					show_debug_message("Activating " + _items[_i]);
-					instance_create_depth(0,0,obj_itemizer.depth, asset_get_index(_items[_i]));
+					instance_create_depth(0,0,0, asset_get_index(_items[_i]));
 				
 				}
 			}
 		}
 	}
 	
-	// Change the background if necessary
-	var _layer_id = layer_get_id("Background");
-	var _background_id = layer_background_get_id(_layer_id);
-	
-	// What is the current background sprite?
-	var _background_sprite = layer_background_get_sprite(_background_id);
-		
-	show_debug_message("scr_game_build: Old bg sprite - " + string(_background_sprite));
-	show_debug_message("scr_game_build: New bg sprite - " + string(_load_array.background_sprite));
-	
-	// Instantly change the background, but add a fade to disguise this *instantaneous* nature of the change
-	layer_background_sprite(_background_id, _load_array.background_sprite);
-	
-	obj_game.state.background_sprite = _load_array.background_sprite;
+	//// Change the background if necessary
+	//var _layer_id = layer_get_id("Background");
+	//var _background_id = layer_background_get_id(_layer_id);
+	//
+	//// What is the current background sprite?
+	//var _background_sprite = layer_background_get_sprite(_background_id);
+		//
+	//show_debug_message("scr_game_build: Old bg sprite - " + string(_background_sprite));
+	//show_debug_message("scr_game_build: New bg sprite - " + string(_load_array.background_sprite));
+	//
+	//// Instantly change the background, but add a fade to disguise this *instantaneous* nature of the change
+	//layer_background_sprite(_background_id, _load_array.background_sprite);
+	//
+	//obj_game.state.background_sprite = _load_array.background_sprite;
 	//}
 	
 	show_debug_message("scr_game_load: Loaded game!");

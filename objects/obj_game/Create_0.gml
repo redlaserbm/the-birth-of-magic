@@ -23,6 +23,17 @@ state = {
 	// Because of code limitations, we're going to track "player" variables here
 	rarium_count: 0,
 	
+    // An array for tracking how much rarium was gained across levels
+    net_rarium: {},
+    
+    // Concerns how much rarium the player has at the start of a level
+    saved_rarium: 0,
+    
+    // Track the rooms the player has cleared
+    visited_rooms: [],
+    
+    // Concerns whether the player actually beat the level or is just warping from place-to-place
+    room_cleared: false
 	
 };
 
