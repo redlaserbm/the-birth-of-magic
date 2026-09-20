@@ -110,7 +110,7 @@ var projected_position_y = y + lengthdir_y(speed + GRID_SIZE/2, direction)
 var py = projected_position_y // also saves to instance for function scoping
 
 if (walking) {
-    x += 10000
+    x += 10000;
     for (var i = 0; i < array_length(UNWALKABLE_TERRAIN); i++) {
         var terr_obj = UNWALKABLE_TERRAIN[i]
         var collision = instance_position(px, py, terr_obj)
@@ -130,7 +130,13 @@ if (walking) {
             
         }
     }
-    x -= 10000 // safeguard self-collision
+    x -= 10000; // safeguard self-collision
+    if (x > room_width) {
+        x -= 10000;
+    }
+    if (x < 0) {
+        x += 10000;
+    }
 }
 
 
