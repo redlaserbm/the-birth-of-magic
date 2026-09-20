@@ -17,6 +17,16 @@ spell_dictionary = [
     // createSpell("Meteor")
 ]
 
+if (global.debug) {
+    spell_dictionary = [
+    createSpell("Drop Pebble", 0, dropPebble, sfx_drop_pebble),
+    createSpell("Levitate", 1, levitatePebble, sfx_levitate),
+    createSpell("Shove", 3, pushGuard, sfx_shove),
+    createSpell("Swap", 5, swapGuard, sfx_swap),
+    // createSpell("Meteor")
+]
+}
+
 function createSpell(name, cost = 0, effect = undefined, sfx = undefined) {
     effect ??= function() {
         show_debug_message("Spell " + name + " used")
