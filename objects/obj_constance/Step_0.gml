@@ -80,12 +80,9 @@ if (obj_game.state.flags.obtained_first_rarium) {
         //cast
         show_debug_message($"casting: {current_spell.name}")
         
-        obj_game.state.rarium_count -= current_spell.cost;
         
         current_spell.effect()
-        if !is_undefined(current_spell.sfx) {
-            audio_play_sound(current_spell.sfx, 1, false);
-        }
+
     }
     
     if (_a_button) {
