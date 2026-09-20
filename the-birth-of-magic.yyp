@@ -222,7 +222,6 @@
   "RoomOrderNodes":[
     {"roomId":{"name":"rm_title","path":"rooms/rm_title/rm_title.yy",},},
     {"roomId":{"name":"rm_cutscene_intro","path":"rooms/rm_cutscene_intro/rm_cutscene_intro.yy",},},
-    {"roomId":{"name":"rm_EDITMELASER","path":"rooms/rm_EDITMELASER/rm_EDITMELASER.yy",},},
     {"roomId":{"name":"rm_testing_ground","path":"rooms/rm_testing_ground/rm_testing_ground.yy",},},
     {"roomId":{"name":"rm_tutorial_movement","path":"rooms/rm_tutorial_movement/rm_tutorial_movement.yy",},},
     {"roomId":{"name":"rm_tutorial_guards","path":"rooms/rm_tutorial_guards/rm_tutorial_guards.yy",},},
@@ -241,6 +240,7 @@
     {"roomId":{"name":"rm_credits","path":"rooms/rm_credits/rm_credits.yy",},},
     {"roomId":{"name":"rm_parent_level","path":"rooms/rm_parent_level/rm_parent_level.yy",},},
     {"roomId":{"name":"rm_keylock","path":"rooms/rm_keylock/rm_keylock.yy",},},
+    {"roomId":{"name":"rm_EDITMELASER","path":"rooms/rm_EDITMELASER/rm_EDITMELASER.yy",},},
     {"roomId":{"name":"rm_EDITMELASER_1","path":"rooms/rm_EDITMELASER_1/rm_EDITMELASER_1.yy",},},
     {"roomId":{"name":"rm_EDITMELASER_2","path":"rooms/rm_EDITMELASER_2/rm_EDITMELASER_2.yy",},},
     {"roomId":{"name":"rm_EDITMELASER_3","path":"rooms/rm_EDITMELASER_3/rm_EDITMELASER_3.yy",},},
