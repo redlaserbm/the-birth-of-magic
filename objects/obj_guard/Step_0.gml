@@ -103,6 +103,26 @@ if(((x != target_x) || (y != target_y)) && walking) {
     walking = false;
 }
 
+// check collisions:
+var projected_position_x = x + lengthdir_x(speed, direction)
+px = projected_position_x // shorthand lol
+var projected_position_y = y + lengthdir_y(speed, direction)
+py = projected_position_y // also saves to instance for function scoping
+
+if (walking) {
+    array_foreach(UNWALKABLE_TERRAIN, function collide(terr_obj, index) {
+        var collision = instance_position(px, py, terr_obj)
+        if (collision != noone) {
+            if (collision.id == id) return;
+            speed = -1 
+            walking = false;
+            x = collision.x - lengthdir_x(GRID_SIZE, direction)
+            y = collision.y - lengthdir_y(GRID_SIZE, direction)
+        }
+    })
+}
+
+
 if (keyboard_check_pressed(ord("C")) && global.debug) { // walk forward macro
     walk_to_location(x + lengthdir_x(GRID_SIZE, direction), y + lengthdir_y(GRID_SIZE, direction))
 }
