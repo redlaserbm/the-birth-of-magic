@@ -5,7 +5,8 @@ event_inherited();
 scr_activate();
 
 // Amount of time (in frames for either a fade out or fade in to occur)
-transition_time = 60;
+transition_time = 30;
+if (global.debug) transition_time = 1
 timer = 0;
 
 if !variable_instance_exists(self, "target_room") {
