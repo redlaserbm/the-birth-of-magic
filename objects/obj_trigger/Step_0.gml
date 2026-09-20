@@ -14,6 +14,7 @@
 //}
 
 if (place_meeting(x,y, obj_constance)) {
+    obj_game.state.room_cleared = true;
     instance_create_depth(0,0,0,obj_transition, {target_room: room_next(room)});
     instance_destroy();
 }

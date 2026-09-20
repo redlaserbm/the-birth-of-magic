@@ -5,7 +5,7 @@ credits = [
     ["Executive Producer", ["redlaserbm"]],
     ["Gameplay Concept", ["SpoonOil"]],
     ["Level Design", ["SpoonOil", "redlaserbm"]],
-    ["Programming", ["SpoonOil", "redlaserbm"]],
+    ["Programming", ["redlaserbm", "SpoonOil"]],
     ["Character Design", ["redlaserbm", "icyywifie"]],
     ["Art and Music", ["redlaserbm"]],
     ["Writing", ["redlaserbm"]]

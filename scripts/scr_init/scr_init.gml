@@ -26,6 +26,13 @@ speaker = ds_map_create();
 ds_map_add(speaker, spr_laser_idle, "Laser");
 ds_map_add(speaker, pt_narrator, "Narrator");
 
+room_display_names = ds_map_create();
+ds_map_add(room_display_names, rm_cutscene_intro, "Introduction");
+ds_map_add(room_display_names, rm_tutorial_movement, "Movement");
+ds_map_add(room_display_names, rm_tutorial_guards, "Guards");
+ds_map_add(room_display_names, rm_cutscene_rarium, "Birth of Magic");
+ds_map_add(room_display_names, rm_tutorial_pebbles, "Pebbles");
+
 // ### AUDIO ###
 volume = {
 	master: 1,

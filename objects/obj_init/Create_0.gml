@@ -5,8 +5,7 @@
 objects = [
 	obj_game, 
 	// obj_logger, 
-	// obj_itemizer, 
-	// obj_map, 
+	// obj_itemizer,
 	obj_music,
 	obj_background];
 

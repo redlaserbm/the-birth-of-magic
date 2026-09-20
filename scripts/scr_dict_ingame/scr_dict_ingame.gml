@@ -22,13 +22,19 @@ function scr_dict_ingame(_text_id){
             scr_text(pt_narrator, 0, "If you get stuck, press the Start button *Enter* to restart the level.")
             break;
         
-        case("tutorial_rarium"):
-            scr_text(pt_narrator, 0, "Rarium lets you cast spells to influence guard positioning.");
-            scr_text(pt_narrator, 0, "Use the A button (Z key) to switch between spells.");
-            scr_text(pt_narrator, 0, "Use the B button (X key) to cast a spell.");
-            scr_text(pt_narrator, 0, "Casting spells costs rarium. You must have enough rarium to cast a spell.");
-            scr_text(pt_narrator, 0, "The cost of the current spell displayed in pink text on the bottom-right.");
-            
+        case("tutorial_aiming"):
+            scr_text(pt_narrator, 0, "You can aim your spells before casting them.");
+            scr_text(pt_narrator, 0, "To aim, hold the X key and use the D-pad.");
+            scr_text(pt_narrator, 0, "Release the X key to cast the spell in the desired direction.");
+            break;
+        
+        case("tutorial_persistence"):
+            scr_text(pt_narrator, 0, "Rarium you collect persists across levels.");
+            scr_text(pt_narrator, 0, "Try to solve early levels with as little rarium as possible.");
+            scr_text(pt_narrator, 0, "You may need that rarium in order to solve later levels!");
+            scr_text(pt_narrator, 0, "You can backtrack to previous levels with select *SPACEBAR* if needed.");
+            scr_text(pt_narrator, 0, "While on the level select screen, use the arrow keys to select a level.");
+            scr_text(pt_narrator, 0, "Press X to warp to that level. Press Z to exit the menu without warping.");
             break;
         
         
