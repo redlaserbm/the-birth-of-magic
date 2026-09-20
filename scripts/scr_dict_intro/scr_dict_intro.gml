@@ -11,7 +11,7 @@ function scr_dict_intro(_text_id){
 			scr_text(pt_narrator, 0, "Until now...");
 			
 			scr_text(pt_lagrange, 1, "Constance, I must warn you.");
-			scr_text(pt_lagrange, 1, "This might be dangerous.");
+			scr_text(pt_lagrange, 1, "This will be dangerous.");
 			scr_text(pt_lagrange, 1, "I can't be the only researcher who's been studying every map written...");
 			scr_text(pt_lagrange, 1, "trying to pinpoint where this stuff is.");
 			scr_text(pt_lagrange, 1, "The truth is, it's imperative that we get there before anyone else.");
