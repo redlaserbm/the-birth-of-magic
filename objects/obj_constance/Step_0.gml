@@ -118,7 +118,7 @@ if (_select_button && instance_number(obj_level_select) < 1 && array_length(obj_
 }
 
 // CONSTANCE DIES IF THEY ARE HIT BY A SWORD
-if (place_meeting(x,y,obj_sword) || _start_button) {
+if (instance_place(x,y,obj_sword) || _start_button) {
     instance_destroy(self);
     audio_play_sound(sfx_hit_by_sword, 1, false);
     if (instance_number(obj_music) > 0) {
