@@ -35,6 +35,10 @@ ds_map_add(room_display_names, rm_tutorial_pebbles, "Pebbles");
 ds_map_add(room_display_names, rm_tutorial_shove, "Shoving");
 ds_map_add(room_display_names, rm_tutorial_swap, "Swapping");
 ds_map_add(room_display_names, rm_shove_swap, "Bridge The Gap");
+ds_map_add(room_display_names, rm_corridor, "Corridor");
+ds_map_add(room_display_names, rm_claustrophobic, "Claustrophobic");
+ds_map_add(room_display_names, rm_stash, "The Stash");
+ds_map_add(room_display_names, rm_driveby, "Driveby");
 
 // ### AUDIO ###
 volume = {

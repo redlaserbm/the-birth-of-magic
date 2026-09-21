@@ -47,7 +47,7 @@ function scr_dict_ingame(_text_id){
             scr_text(pt_narrator, 0, "Rarium you collect persists across levels.");
             scr_text(pt_narrator, 0, "If you don't have enough rarium to solve the current level...");
             scr_text(pt_narrator, 0, "Try backtracking to a previous level and solving it using less rarium!");
-            scr_text(pt_narrator, 0, "You can backtrack to previous levels with select key *SPACEBAR* if needed.");
+            scr_text(pt_narrator, 0, "You can backtrack to previous levels with select key *SPACEBAR*");
             scr_text(pt_narrator, 0, "While on the level select screen, use the d-pad to select a level.");
             scr_text(pt_narrator, 0, "Press B to warp to that level. Press A to exit the menu without warping.");
             break;

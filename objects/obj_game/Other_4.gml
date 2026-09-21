@@ -104,6 +104,12 @@ switch (room) {
         global.dictionary = scr_dict_imani;
         break;
     
+    case rm_corridor:
+        global.dictionary = scr_dict_ingame;
+        scr_textbox_create("tutorial_persistence")
+        obj_music.change_music(mus_caves);
+        break;
+    
     case rm_cutscene_end:
         global.dictionary = scr_dict_end;
         break;

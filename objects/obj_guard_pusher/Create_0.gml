@@ -1,2 +1,2 @@
 target = noone
-speed = 10
+speed = 1

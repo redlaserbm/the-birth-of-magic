@@ -51,7 +51,7 @@ function dropPebble() {
     with obj_constance {
         var pebble_pos_x = x + lengthdir_x(GRID_SIZE, direction)
         var pebble_pos_y = y + lengthdir_y(GRID_SIZE, direction)        
-        if (place_meeting(pebble_pos_x, pebble_pos_y, obj_wall) || place_meeting(pebble_pos_x, pebble_pos_y, obj_pebble) || place_meeting(pebble_pos_x, pebble_pos_y, obj_npc_test)) {
+        if (place_meeting(pebble_pos_x, pebble_pos_y, [obj_wall, obj_guard, obj_pebble, obj_impassable])) {
             return
         }
         

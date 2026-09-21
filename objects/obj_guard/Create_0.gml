@@ -1,4 +1,4 @@
-direction = 90;
+direction = 270;
 timer = 0;
 
 // For simulating how long the player has persisted on the left or right of the guard.
