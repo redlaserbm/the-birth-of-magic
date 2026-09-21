@@ -72,35 +72,14 @@ var _in_front_2 = position_meeting(
    [obj_constance, obj_guard]
 );
 
-if ((_in_front_1 || _in_front_2) && (!falling_to_death)) {
-    if (instance_number(obj_sword) < 1) {
-        //instance_create_depth(
-            //x + 1.5*cos(direction*pi/180)*GRID_SIZE,
-            //y - 1.5*sin(direction*pi/180)*GRID_SIZE, 
-            //depth, 
-            //obj_sword,
-            //{init_direction: direction}
-        //);
-        
-        var _sword = instance_create_layer(
-            x + 1.5*cos(direction*pi/180)*GRID_SIZE,
-            y - 1.5*sin(direction*pi/180)*GRID_SIZE,
-            "Instances",
-            obj_sword,
-            {
-                direction: direction,
-                image_angle: direction
-            }
-        );
-        _sword.direction = direction;
-        _sword.image_angle = _sword.direction;
-    }
-    
+if ((_in_front_1 || _in_front_2) && !falling_to_death && alarm[0]==-1) {
+    alarm[0] = 2
 }
 
 
 // GUARDS DIE IF THEY ARE HIT BY A SWORD
-if (place_meeting(x,y,obj_sword) && alarm[0] == -1) {
+var _collided_sword = instance_position(x, y, obj_sword) 
+if (_collided_sword != noone && _collided_sword.owner_id != id) {
     instance_destroy(self);
     audio_play_sound(sfx_hit_by_sword, 1, false);
 }
@@ -117,9 +96,9 @@ if(((x != target_x) || (y != target_y)) && walking) {
 }
 
 // check collisions:
-var projected_position_x = x + lengthdir_x(speed + GRID_SIZE/2, direction)
+var projected_position_x = x + lengthdir_x(speed + GRID_SIZE/2.1, direction)
 var px = projected_position_x // shorthand lol
-var projected_position_y = y + lengthdir_y(speed + GRID_SIZE/2, direction)
+var projected_position_y = y + lengthdir_y(speed + GRID_SIZE/2.1, direction)
 var py = projected_position_y // also saves to instance for function scoping
 
 if (walking) {
@@ -135,7 +114,7 @@ if (walking) {
             var new_y = collision.y - lengthdir_y(GRID_SIZE, direction)
             
             //clamp to axis to prevent unintended movement 
-            if (direction == 90 || direction == 180) {
+            if (direction == 90 || direction == 270) {
                 y = new_y
             } else {
                 x = new_x
@@ -154,9 +133,9 @@ if (walking) {
 
 
 
-if (keyboard_check_pressed(ord("C")) && global.debug) { // walk forward macro
-    walk_to_location(x + lengthdir_x(GRID_SIZE, direction), y + lengthdir_y(GRID_SIZE, direction))
-}
+//if (keyboard_check_pressed(ord("C")) && global.debug) { // walk forward macro
+    //walk_to_location(x + lengthdir_x(GRID_SIZE, direction), y + lengthdir_y(GRID_SIZE, direction))
+//}
 
 
 // Draw the correct idle sprite depending on which direction the guard is facing in

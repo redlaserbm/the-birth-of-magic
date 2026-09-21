@@ -34,5 +34,5 @@
     "path":"sprites/spr_impassable/spr_impassable.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

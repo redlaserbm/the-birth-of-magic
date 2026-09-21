@@ -34,3 +34,5 @@ function walk_to_location(_x, _y) {
     target_y = _y
     show_debug_message($"target changed to {target_x}, {target_y}, walking = {walking}")
 }
+
+current_sword = noone
