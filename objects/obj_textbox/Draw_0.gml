@@ -4,7 +4,7 @@
 // Assign buttons for accepting and skipping dialogue
 // Skipping text on acccident may be catostrophic to the player experience. I'm disabling text skip entirely.
 accept_key = keyboard_check_pressed(global.buttons.b_button) && state.active && timer > 2; // Only try to advance dialogue if we are in the game state.
-skip_key = keyboard_check_pressed(global.buttons.a_button) && state.active && timer > 2 && global.debug;
+skip_key = keyboard_check_pressed(global.buttons.a_button) && state.active && timer > 2;
 
 // Position the textbox so we see it
 var _textbox_x = camera_get_view_x(view_camera[0]);
