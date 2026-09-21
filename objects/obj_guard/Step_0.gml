@@ -100,7 +100,7 @@ if ((_in_front_1 || _in_front_2) && (!falling_to_death)) {
 
 
 // GUARDS DIE IF THEY ARE HIT BY A SWORD
-if (place_meeting(x,y,obj_sword)) {
+if (place_meeting(x,y,obj_sword) && alarm[0] == -1) {
     instance_destroy(self);
     audio_play_sound(sfx_hit_by_sword, 1, false);
 }

@@ -126,13 +126,9 @@ if (room == rm_parent_level) {
 } else if (room == rm_cutscene_imani) {
     scr_textbox_create("meet_imani");
     obj_music.change_music(mus_mysterious);
-} else if (room == rm_dummy_puzzle) {
-    obj_music.change_music(mus_caves);
 } else if (room == rm_cutscene_rarium) {
     scr_textbox_create("rarium_get");
     obj_music.change_music(mus_mysterious);
-} else if (room == rm_dummy_puzzle_1) {
-    obj_music.change_music(mus_caves);
 }
 	
 // RARIUM COMPUTATION 
