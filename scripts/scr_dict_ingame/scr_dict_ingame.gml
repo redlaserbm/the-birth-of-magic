@@ -29,6 +29,12 @@ function scr_dict_ingame(_text_id){
             scr_text(pt_narrator, 0, "Release the B button to cast the spell in the desired direction.");
             break;
         
+        case("tutorial_vision"):
+            scr_text(pt_narrator, 0, "Guards walking towards pebbles have tunnel vision. That is...");
+            scr_text(pt_narrator, 0, "They can only see what's in front of them!");
+            scr_text(pt_narrator, 0, "You can exploit this to move through otherwise impassable areas.");
+            break;
+        
         case("tutorial_shove"):
             scr_text(pt_narrator, 0, "The shove spell lets you shove guards out of position.");
             scr_text(pt_narrator, 0, "This is useful when pebbles can't be safely used, but it costs 3 rarium.");
