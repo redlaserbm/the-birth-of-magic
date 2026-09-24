@@ -23,6 +23,12 @@ function scr_dict_ingame(_text_id){
             scr_text(pt_narrator, 0, "If you get stuck, press the Start button *Enter* to restart the level.")
             break;
         
+        case("tutorial_aim"):
+            scr_text(pt_narrator, 0, "You can aim your spells before casting them.");
+            scr_text(pt_narrator, 0, "To aim, hold the B button and use the D-pad.");
+            scr_text(pt_narrator, 0, "Release the B button to cast the spell in the desired direction.");
+            break;
+        
         case("tutorial_shove"):
             scr_text(pt_narrator, 0, "The shove spell lets you shove guards out of position.");
             scr_text(pt_narrator, 0, "This is useful when pebbles can't be safely used, but it costs 3 rarium.");
@@ -38,9 +44,6 @@ function scr_dict_ingame(_text_id){
             scr_text(pt_narrator, 0, "Your spells are incredibly powerful!");
             scr_text(pt_narrator, 0, "You can cast most spells from a faraway distance...");
             scr_text(pt_narrator, 0, "so long as the target is in your line of sight, even if off screen!");
-            scr_text(pt_narrator, 0, "Also, you can aim your spells before casting them.");
-            scr_text(pt_narrator, 0, "To aim, hold the B button and use the D-pad.");
-            scr_text(pt_narrator, 0, "Release the B button to cast the spell in the desired direction.");
             break;
         
         case("tutorial_persistence"):

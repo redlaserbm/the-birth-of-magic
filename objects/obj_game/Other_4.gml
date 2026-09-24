@@ -57,6 +57,11 @@ switch (room) {
         scr_textbox_create("tutorial_pebbles");
         break;
     
+    case rm_tutorial_aim:
+        global.dictionary = scr_dict_ingame;
+        scr_textbox_create("tutorial_aim");
+        break;
+    
     case rm_tutorial_shove:
         
         if !(state.flags.learned_shove) {

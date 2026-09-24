@@ -82,6 +82,7 @@
     {"name":"inst_6A249CC9","path":"rooms/rm_tutorial_swap/rm_tutorial_swap.yy",},
     {"name":"inst_43B830EF","path":"rooms/rm_tutorial_swap/rm_tutorial_swap.yy",},
     {"name":"inst_33FAC39A","path":"rooms/rm_tutorial_swap/rm_tutorial_swap.yy",},
+    {"name":"inst_31ECDE97","path":"rooms/rm_tutorial_swap/rm_tutorial_swap.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -162,6 +163,7 @@
         {"$GMRInstance":"v4","%Name":"inst_6A249CC9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6A249CC9","objectId":{"name":"obj_impassable","path":"objects/obj_impassable/obj_impassable.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":152.0,"y":168.0,},
         {"$GMRInstance":"v4","%Name":"inst_43B830EF","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_43B830EF","objectId":{"name":"obj_impassable","path":"objects/obj_impassable/obj_impassable.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":168.0,"y":168.0,},
         {"$GMRInstance":"v4","%Name":"inst_33FAC39A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_33FAC39A","objectId":{"name":"obj_impassable","path":"objects/obj_impassable/obj_impassable.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":184.0,"y":168.0,},
+        {"$GMRInstance":"v4","%Name":"inst_31ECDE97","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_31ECDE97","objectId":{"name":"obj_rarium","path":"objects/obj_rarium/obj_rarium.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":112.0,"y":208.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_2","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":false,"layers":[],"name":"Tiles_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":18,"SerialiseWidth":20,"TileCompressedData":[
           -11,0,1,20,-3,-2147483648,3,22,-2147483648,0,-3,-2147483648,-10,0,1,20,-3,0,5,22,-2147483648,0,0,-2147483648,

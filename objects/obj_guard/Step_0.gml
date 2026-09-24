@@ -61,14 +61,14 @@ if (speed == 0) {
 // Check if Constance is *in front* of the guard.
 // If Constance is in front of the guard (up to two squares away), attack them!
 var _in_front_1 = position_meeting(
-    x + cos(direction*pi/180)*GRID_SIZE, 
-    y - sin(direction*pi/180)*GRID_SIZE,
+    x + lengthdir_x(GRID_SIZE, direction), 
+    y + lengthdir_y(GRID_SIZE, direction),
     [obj_constance, obj_guard]
 );
 
 var _in_front_2 = position_meeting(
-    x + 2*cos(direction*pi/180)*GRID_SIZE, 
-    y - 2*sin(direction*pi/180)*GRID_SIZE,
+    x + lengthdir_x(2*GRID_SIZE, direction), 
+    y + lengthdir_y(2*GRID_SIZE, direction),
    [obj_constance, obj_guard]
 );
 
@@ -79,9 +79,8 @@ if ((_in_front_1 || _in_front_2) && !falling_to_death && alarm[0]==-1) {
 
 // GUARDS DIE IF THEY ARE HIT BY A SWORD
 var _collided_sword = instance_position(x, y, obj_sword) 
-if (_collided_sword != noone && _collided_sword.owner_id != id) {
-    instance_destroy(self);
-    audio_play_sound(sfx_hit_by_sword, 1, false);
+if (_collided_sword != noone && _collided_sword.owner_id != id && alarm[1]==-1) {
+    alarm[1] = 3;
 }
 
 
