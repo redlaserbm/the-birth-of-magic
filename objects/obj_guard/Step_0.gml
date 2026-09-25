@@ -64,16 +64,24 @@ var _in_front_1 = position_meeting(
     x + lengthdir_x(GRID_SIZE, direction), 
     y + lengthdir_y(GRID_SIZE, direction),
     [obj_constance, obj_guard]
+) && !position_meeting(
+    x + lengthdir_x(GRID_SIZE, direction), 
+    y + lengthdir_y(GRID_SIZE, direction),
+    [obj_wall]
 );
 
 var _in_front_2 = position_meeting(
     x + lengthdir_x(2*GRID_SIZE, direction), 
     y + lengthdir_y(2*GRID_SIZE, direction),
    [obj_constance, obj_guard]
+) && !position_meeting(
+    x + lengthdir_x(GRID_SIZE, direction), 
+    y + lengthdir_y(GRID_SIZE, direction),
+    [obj_wall]
 );
 
 if ((_in_front_1 || _in_front_2) && !falling_to_death && alarm[0]==-1) {
-    alarm[0] = 2
+    alarm[0] = 2;
 }
 
 
@@ -105,9 +113,11 @@ if (walking) {
     for (var i = 0; i < array_length(UNWALKABLE_TERRAIN); i++) {
         var terr_obj = UNWALKABLE_TERRAIN[i]
         var collision = instance_position(px, py, terr_obj)
-        if (collision != noone && collision.id != id) {
+        if ((collision != noone && collision.id != id) && (collision.object_index != obj_pebble || (collision.object_index == obj_pebble && collision.id == target_pebble))) {
+            show_debug_message($"Collided with {collision.object_index}")
             speed = 0 
             walking = false;
+            target_pebble = noone;
             
             var new_x = collision.x - lengthdir_x(GRID_SIZE, direction)
             var new_y = collision.y - lengthdir_y(GRID_SIZE, direction)
@@ -118,7 +128,7 @@ if (walking) {
             } else {
                 x = new_x
             }
-            
+            break;
         }
     }
     x -= 10000; // safeguard self-collision

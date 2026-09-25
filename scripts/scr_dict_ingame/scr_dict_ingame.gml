@@ -40,6 +40,11 @@ function scr_dict_ingame(_text_id){
             scr_text(pt_narrator, 0, "This is useful when pebbles can't be safely used, but it costs 3 rarium.");
             break;
         
+        case("tutorial_behavior"):
+            scr_text(pt_narrator, 0, "Guards have fast reaction times! Too fast in fact...");
+            scr_text(pt_narrator, 0, "What happens when one guard enters the sightline of another?");
+            break;
+        
         case("tutorial_swap"):
             scr_text(pt_narrator, 0, "The swap spell lets you trade positions with a guard.");
             scr_text(pt_narrator, 0, "This is a useful way to navigate through impassable terrain!");
@@ -53,12 +58,13 @@ function scr_dict_ingame(_text_id){
             break;
         
         case("tutorial_persistence"):
-            scr_text(pt_narrator, 0, "Rarium you collect persists across levels.");
             scr_text(pt_narrator, 0, "If you don't have enough rarium to solve the current level...");
             scr_text(pt_narrator, 0, "Try backtracking to a previous level and solving it using less rarium!");
             scr_text(pt_narrator, 0, "You can backtrack to previous levels with select key *SPACEBAR*");
-            scr_text(pt_narrator, 0, "While on the level select screen, use the d-pad to select a level.");
-            scr_text(pt_narrator, 0, "Press B to warp to that level. Press A to exit the menu without warping.");
+            scr_text(pt_narrator, 0, "Your rarium count will temporarily change to reflect the fact that...");
+            scr_text(pt_narrator, 0, "you are essentially going back in time to the past.")
+            scr_text(pt_narrator, 0, "Your rarium count will return to normal when you return...");
+            scr_text(pt_narrator, 0, "to the current level.");
             break;
 	}
 }

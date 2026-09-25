@@ -30,6 +30,7 @@ room_display_names = ds_map_create();
 ds_map_add(room_display_names, rm_cutscene_intro, "Introduction");
 ds_map_add(room_display_names, rm_tutorial_movement, "Movement");
 ds_map_add(room_display_names, rm_tutorial_guards, "Guards");
+ds_map_add(room_display_names, rm_tutorial_guards_1, "More Guards");
 ds_map_add(room_display_names, rm_cutscene_rarium, "Birth of Magic");
 ds_map_add(room_display_names, rm_tutorial_pebbles, "Pebbles");
 ds_map_add(room_display_names, rm_tutorial_shove, "Shoving");
