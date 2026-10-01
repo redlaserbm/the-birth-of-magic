@@ -31,7 +31,7 @@ function scr_dict_ingame(_text_id){
         
         case("tutorial_vision"):
             scr_text(pt_narrator, 0, "Guards walking towards pebbles have tunnel vision. That is...");
-            scr_text(pt_narrator, 0, "They can only see what's in front of them!");
+            scr_text(pt_narrator, 0, "They can only see what's in front of them while distracted!");
             scr_text(pt_narrator, 0, "You can exploit this to move through otherwise impassable areas.");
             break;
         

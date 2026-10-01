@@ -62,6 +62,11 @@ switch (room) {
         scr_textbox_create("tutorial_aim");
         break;
     
+    case rm_tutorial_distraction:
+        global.dictionary = scr_dict_ingame;
+        scr_textbox_create("tutorial_vision");
+        break;
+    
     case rm_tutorial_pebble_shove:
         global.dictionary = scr_dict_ingame;
         scr_textbox_create("tutorial_behavior");
