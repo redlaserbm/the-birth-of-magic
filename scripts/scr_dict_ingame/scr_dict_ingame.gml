@@ -3,7 +3,9 @@ function scr_dict_ingame(_text_id){
 	switch(_text_id){
 		
         case("tutorial_movement"):
+            scr_text(pt_narrator, 0, "Use the B button *X* to advance dialogue.");
             scr_text(pt_narrator, 0, "Use the D-Pad *arrow keys* to move");
+            scr_text(pt_narrator, 0, "Use the A button *Z* to skip dialogue.");
             break;
         
         case("tutorial_guards"):
@@ -12,13 +14,9 @@ function scr_dict_ingame(_text_id){
         
         case("tutorial_pebbles"):
             scr_text(pt_narrator, 0, "You can use pebbles to lure guards out of their position.");
-            scr_text(pt_narrator, 0, "Press the A button *Z* to switch between spells.");
-            scr_text(pt_narrator, 0, "Press the B button *X* to cast a spell.");
-            scr_text(pt_narrator, 0, "You have just learned two new spells.");
-            scr_text(pt_narrator, 0, "One lets you drop pebbles on the ground.");
-            scr_text(pt_narrator, 0, "The other lets you levitate those pebbles off of the ground.");
-            scr_text(pt_narrator, 0, "Levitated pebbles will draw the attention of guards.");
-            scr_text(pt_narrator, 0, "Levitation costs 1 rarium! You must spend rarium to cast most spells.");
+            scr_text(pt_narrator, 0, "Press the A button to switch between spells.");
+            scr_text(pt_narrator, 0, "Press the B button to cast a spell.");
+            scr_text(pt_narrator, 0, "You must spend rarium to cast most spells.");
             scr_text(pt_narrator, 0, "The HUD displays your current rarium count and spell cost.");
             scr_text(pt_narrator, 0, "If you get stuck, press the Start button *Enter* to restart the level.")
             break;
