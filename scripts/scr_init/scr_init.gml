@@ -17,7 +17,7 @@ buttons = {
 	start: vk_enter
 };
 
-debug = false;
+debug = true;
 
 // ### SPEAKERS ###
 
@@ -30,15 +30,24 @@ room_display_names = ds_map_create();
 ds_map_add(room_display_names, rm_cutscene_intro, "Introduction");
 ds_map_add(room_display_names, rm_tutorial_movement, "Movement");
 ds_map_add(room_display_names, rm_tutorial_guards, "Guards");
+ds_map_add(room_display_names, rm_tutorial_guards_1, "More Guards");
 ds_map_add(room_display_names, rm_cutscene_rarium, "Birth of Magic");
 ds_map_add(room_display_names, rm_tutorial_pebbles, "Pebbles");
+ds_map_add(room_display_names, rm_tutorial_aim, "Aiming");
 ds_map_add(room_display_names, rm_tutorial_shove, "Shoving");
+ds_map_add(room_display_names, rm_tutorial_distraction, "Distraction");
+ds_map_add(room_display_names, rm_pebble_shove, "Sniper");
 ds_map_add(room_display_names, rm_tutorial_swap, "Swapping");
 ds_map_add(room_display_names, rm_shove_swap, "Bridge The Gap");
+ds_map_add(room_display_names, rm_cutscene_imani, "Meet Imani");
 ds_map_add(room_display_names, rm_corridor, "Corridor");
+ds_map_add(room_display_names, rm_faux_swap, "Faux Swap");
+ds_map_add(room_display_names, rm_guide_dog, "Guide Dog");
+ds_map_add(room_display_names, rm_retrace, "Retrace");
 ds_map_add(room_display_names, rm_claustrophobic, "Claustrophobic");
+ds_map_add(room_display_names, rm_barrier, "Dumb Guard");
 ds_map_add(room_display_names, rm_stash, "The Stash");
-ds_map_add(room_display_names, rm_driveby, "Driveby");
+ds_map_add(room_display_names, rm_driveby_improved, "Driveby");
 
 // ### AUDIO ###
 volume = {

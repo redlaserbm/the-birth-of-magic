@@ -1,1 +1,1 @@
-amount = 6;
+amount = 8;

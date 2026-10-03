@@ -14,6 +14,7 @@ function activate() {
     array_foreach(hits, function (hit, index) {
         if (hit != noone) {
             hit.walk_to_location(x, y)
+            hit.target_pebble = id;
         }
     })
 }
