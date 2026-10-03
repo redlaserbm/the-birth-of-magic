@@ -40,6 +40,10 @@ function scr_dict_ingame(_text_id){
             scr_text(pt_narrator, 0, "This is useful when pebbles can't be safely used, but it costs 3 rarium.");
             break;
         
+        case("tutorial_levitation"):
+            scr_text(pt_narrator, 0, "If you need to, you can levitate pebbles from a distance.");
+            break;
+        
         case("tutorial_behavior"):
             scr_text(pt_narrator, 0, "Guards have fast reaction times! Too fast in fact...");
             scr_text(pt_narrator, 0, "What happens when one guard enters the sightline of another?");
@@ -65,6 +69,10 @@ function scr_dict_ingame(_text_id){
             scr_text(pt_narrator, 0, "you are essentially going back in time to the past.")
             scr_text(pt_narrator, 0, "Your rarium count will return to normal when you return...");
             scr_text(pt_narrator, 0, "to the current level.");
+            break;
+        
+        case("tutorial_warning"):
+            scr_text(pt_narrator, 0, "I hope you saved enough rarium from the previous levels...");
             break;
 	}
 }

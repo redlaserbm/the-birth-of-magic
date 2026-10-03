@@ -67,9 +67,13 @@ switch (room) {
         scr_textbox_create("tutorial_vision");
         break;
     
-    case rm_tutorial_pebble_shove:
+    case rm_corridor:
         global.dictionary = scr_dict_ingame;
-        scr_textbox_create("tutorial_behavior");
+        scr_textbox_create("tutorial_levitation");
+        break;
+    
+    case rm_pebble_shove:
+        global.dictionary = scr_dict_ingame;
         break;
     
     case rm_tutorial_shove:
@@ -119,11 +123,17 @@ switch (room) {
         global.dictionary = scr_dict_imani;
         break;
     
-    case rm_corridor:
+    case rm_faux_swap:
         global.dictionary = scr_dict_ingame;
-        scr_textbox_create("tutorial_persistence")
+        scr_textbox_create("tutorial_persistence");
         obj_music.change_music(mus_caves);
         break;
+    
+    case rm_barrier:
+        global.dictionary = scr_dict_ingame;
+        scr_textbox_create("tutorial_warning");
+        break;
+        
     
     case rm_cutscene_end:
         global.dictionary = scr_dict_end;
