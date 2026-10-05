@@ -184,7 +184,7 @@
           -6,0,1,27,-9,0,1,27,-9,0,1,27,-3,0,1,-2147483648,-4,0,5,37,26,0,0,-2147483648,-3,38,1,16,-4,0,-5,-2147483648,
           5,37,38,38,0,0,-6,-2147483648,-4,0,-6,-2147483648,-2,0,-54,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_caves","path":"tilesets/ts_caves/ts_caves.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_1","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":18,"SerialiseWidth":10,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_1","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":false,"layers":[],"name":"Tiles_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":18,"SerialiseWidth":10,"TileCompressedData":[
           -3,0,3,53,46,50,-3,46,-4,0,2,53,46,-3,61,1,50,-4,0,1,53,-4,46,1,50,-3,0,7,53,62,46,17,19,46,50,-3,0,
           1,53,-3,46,3,29,46,50,-3,0,1,53,-3,46,7,29,46,50,0,46,46,53,-3,46,4,29,46,50,0,-3,62,-3,46,4,29,46,50,
           0,-3,18,7,19,46,17,39,46,50,0,-3,-2147483648,1,29,-4,46,2,50,-2147483648,-3,46,9,-2147483648,18,19,46,

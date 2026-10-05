@@ -48,6 +48,9 @@ ds_map_add(room_display_names, rm_claustrophobic, "Claustrophobic");
 ds_map_add(room_display_names, rm_barrier, "Dumb Guard");
 ds_map_add(room_display_names, rm_stash, "The Stash");
 ds_map_add(room_display_names, rm_driveby_improved, "Driveby");
+ds_map_add(room_display_names, rm_fissure, "Fissure");
+ds_map_add(room_display_names, rm_clover, "Clover")
+ds_map_add(room_display_names, rm_excavation, "Excavation")
 
 // ### AUDIO ###
 volume = {
