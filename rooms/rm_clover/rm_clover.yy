@@ -79,6 +79,8 @@
     {"name":"inst_67A8A285","path":"rooms/rm_clover/rm_clover.yy",},
     {"name":"inst_42E6603E","path":"rooms/rm_clover/rm_clover.yy",},
     {"name":"inst_7E64C58A","path":"rooms/rm_clover/rm_clover.yy",},
+    {"name":"inst_D03AFC1","path":"rooms/rm_clover/rm_clover.yy",},
+    {"name":"inst_296BDC9E","path":"rooms/rm_clover/rm_clover.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -156,6 +158,8 @@
         {"$GMRInstance":"v4","%Name":"inst_67A8A285","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_67A8A285","objectId":{"name":"obj_rarium_bundle","path":"objects/obj_rarium_bundle/obj_rarium_bundle.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":128.0,"y":64.0,},
         {"$GMRInstance":"v4","%Name":"inst_42E6603E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_42E6603E","objectId":{"name":"obj_rarium","path":"objects/obj_rarium/obj_rarium.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":16.0,"y":64.0,},
         {"$GMRInstance":"v4","%Name":"inst_7E64C58A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7E64C58A","objectId":{"name":"obj_rarium","path":"objects/obj_rarium/obj_rarium.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":112.0,"y":16.0,},
+        {"$GMRInstance":"v4","%Name":"inst_D03AFC1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_D03AFC1","objectId":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":40.0,"y":-8.0,},
+        {"$GMRInstance":"v4","%Name":"inst_296BDC9E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_296BDC9E","objectId":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":120.0,"y":-8.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_2","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":false,"layers":[],"name":"Tiles_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":18,"SerialiseWidth":20,"TileCompressedData":[
           1,10,-8,-2147483648,1,12,-13,-2147483648,4,38,16,15,38,-15,-2147483648,7,29,-2147483648,27,29,-2147483648,
@@ -164,7 +168,7 @@
           1,32,-11,-2147483648,1,30,-6,-2147483648,1,32,-191,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_caves","path":"tilesets/ts_caves/ts_caves.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_1","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":false,"layers":[],"name":"Tiles_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":18,"SerialiseWidth":20,"TileCompressedData":[
-          10,53,61,51,51,61,61,47,47,62,50,-7,0,-3,-2147483648,10,53,51,51,17,18,18,19,51,51,50,-7,0,-3,-2147483648,
+          3,53,61,51,-4,61,3,47,62,50,-7,0,-3,-2147483648,10,53,51,51,17,18,18,19,51,51,50,-7,0,-3,-2147483648,
           10,53,51,17,51,0,0,51,17,19,50,-7,0,-3,-2147483648,10,53,51,27,57,0,0,57,29,51,50,-7,0,-3,-2147483648,
           3,53,51,27,-4,0,3,29,51,50,-7,0,-3,-2147483648,10,53,51,27,51,0,0,51,29,51,50,-7,0,-3,-2147483648,10,
           53,51,51,57,73,73,57,51,51,50,-7,0,-3,-2147483648,2,54,43,-6,51,2,40,55,-7,0,-3,-2147483648,2,0,54,-6,

@@ -48,3 +48,5 @@ state.flags = {
 
 save_key = false;
 load_key = false;
+
+spells_loaded = false;

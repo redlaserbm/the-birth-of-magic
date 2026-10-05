@@ -14,6 +14,35 @@ if (save_key) {
 	scr_game_load();	
 };
 
+if !(spells_loaded) {
+    // When the game first loads, make sure that the player has the spells 
+    // they need!
+    if (state.flags.obtained_first_rarium) {
+        array_insert(
+            global.spell_dictionary,
+            array_length(global.spell_dictionary),
+            createSpell("Drop Pebble", 0, dropPebble, sfx_drop_pebble),
+            createSpell("Levitate", 1, levitatePebble, sfx_levitate),
+        );
+    }
+    if (state.flags.learned_shove) {
+        array_insert(
+            global.spell_dictionary,
+            array_length(global.spell_dictionary),
+            createSpell("Shove", 3, pushGuard, sfx_shove)
+        );
+        state.flags.learned_shove = true;
+    }
+    if (state.flags.learned_swap) {
+        array_insert(
+            global.spell_dictionary,
+            array_length(global.spell_dictionary),
+            createSpell("Swap", 5, swapGuard, sfx_swap)
+        );
+    }
+    spells_loaded = true;
+}
+
 // FOR QUICKLY MOVING BETWEEN ROOMS
 if global.debug {
     if keyboard_check_pressed(ord("Q")) {

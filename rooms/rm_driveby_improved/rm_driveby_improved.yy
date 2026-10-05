@@ -234,11 +234,11 @@
         {"$GMRInstance":"v4","%Name":"inst_2A7A1FAC","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2A7A1FAC","objectId":{"name":"obj_rarium_bundle","path":"objects/obj_rarium_bundle/obj_rarium_bundle.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":112.0,"y":16.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_2","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":false,"layers":[],"name":"Tiles_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":18,"SerialiseWidth":10,"TileCompressedData":[
-          1,10,-8,-2147483648,1,12,-30,-2147483648,1,30,-8,-2147483648,4,32,73,30,31,-4,-2147483648,10,31,32,73,
-          -2147483648,-2147483648,73,20,-2147483648,-2147483648,22,-3,73,-2,-2147483648,2,73,20,-3,-2147483648,
-          -2,11,5,12,-2147483648,-2147483648,73,20,-5,-2147483648,1,22,-3,-2147483648,1,20,-5,-2147483648,1,22,
-          -3,11,-6,-2147483648,1,22,-9,-2147483648,4,22,-2147483648,-2147483648,39,-6,-2147483648,1,22,-3,-2147483648,
-          2,17,26,-4,-2147483648,1,22,-9,-2147483648,1,22,-9,-2147483648,1,22,-9,31,1,32,-10,-2147483648,
+          1,10,-8,-2147483648,1,12,-30,-2147483648,3,30,-2147483648,0,-6,-2147483648,4,32,73,30,31,-4,-2147483648,
+          10,31,32,73,-2147483648,-2147483648,73,20,-2147483648,-2147483648,22,-3,73,-2,-2147483648,2,73,20,-3,
+          -2147483648,-2,11,5,12,-2147483648,-2147483648,73,20,-5,-2147483648,1,22,-3,-2147483648,1,20,-5,-2147483648,
+          1,22,-3,11,-6,-2147483648,1,22,-9,-2147483648,4,22,-2147483648,-2147483648,39,-6,-2147483648,1,22,-3,
+          -2147483648,2,17,26,-4,-2147483648,1,22,-9,-2147483648,1,22,-9,-2147483648,1,22,-9,31,1,32,-10,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_caves","path":"tilesets/ts_caves/ts_caves.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_1","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":false,"layers":[],"name":"Tiles_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":18,"SerialiseWidth":10,"TileCompressedData":[
           2,51,53,-6,62,4,50,51,53,63,-6,51,3,60,50,53,-8,51,2,50,53,-8,51,3,50,54,43,-6,51,19,40,55,51,54,41,

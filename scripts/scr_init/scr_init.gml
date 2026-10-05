@@ -17,7 +17,7 @@ buttons = {
 	start: vk_enter
 };
 
-debug = true;
+debug = false;
 
 // ### SPEAKERS ###
 

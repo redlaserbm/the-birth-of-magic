@@ -15,6 +15,7 @@ scr_game_save();
 if !(array_contains(state.visited_rooms, room)) && (room != rm_title) {
     array_insert(state.visited_rooms, array_length(state.visited_rooms), room);
 }
+
 // Ensure game is reading dialogue from the correct dictionary
 switch (room) {
 	case rm_parent_level:
@@ -129,7 +130,7 @@ switch (room) {
         obj_music.change_music(mus_caves);
         break;
     
-    case rm_barrier:
+    case rm_excavation:
         global.dictionary = scr_dict_ingame;
         scr_textbox_create("tutorial_warning");
         break;

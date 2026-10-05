@@ -72,7 +72,7 @@ if (speed == 0) {
 }
 
 // FOR SPELL CASTING
-if (obj_game.state.flags.obtained_first_rarium) {
+if (obj_game.spells_loaded && obj_game.state.flags.obtained_first_rarium) {
     if (current_spell == noone) {
         current_spell = global.spell_dictionary[spell_index] 
     }
